@@ -90,7 +90,7 @@
     },
     {
       "id": "limtochess_roominfo_bonus_mp_risk",
-      "content": "สูญเสีย SP ={0} (ทำงานเมื่อเข้าห้องนี้)"
+      "content": "โอกาสสูญเสีย SP ={0} (ทำงานเมื่อเข้าห้องนี้)"
     },
     {
       "id": "limtochess_roominfo_list_effect",
@@ -98,7 +98,7 @@
     },
     {
       "id": "limtochess_roominfo_list_penalty",
-      "content": "บทลงโทษ"
+      "content": "สิ่งกีดขวาง"
     },
     {
       "id": "limtochess_roominfo_list_event_boss",
@@ -106,7 +106,7 @@
     },
     {
       "id": "limtochess_roominfo_list_event_skip",
-      "content": "ออกโดยไม่รับ เพื่อหลีกเลี่ยงเอฟเฟกต์หรือบทลงโทษ"
+      "content": "ออกโดยไม่รับ เพื่อหลีกเลี่ยงเอฟเฟกต์หรือสิ่งกีดขวาง"
     },
     {
       "id": "limtochess_roominfo_list_tempt_offer",
@@ -482,7 +482,7 @@
     },
     {
       "id": "limtochess_packselect_confirm_count",
-      "content": "{0}/{1}%"
+      "content": "{0}/{1}"
     },
     {
       "id": "limtochess_packselect_confirm_preview",
@@ -1078,7 +1078,7 @@
     },
     {
       "id": "limtochess_report_retry_button",
-      "content": "เริ่มใหม่ (โอกาสที่เหลือ: {2})"
+      "content": "เริ่มใหม่ (โอกาสที่เหลือ: <color=#6F87FF>{2}</color>)"
     },
     {
       "id": "limtochess_report_retry_button_unlimited",
@@ -1126,7 +1126,7 @@
     },
     {
       "id": "limtochess_final_count",
-      "content": "{0}<color=#a16a3b>/1</color>"
+      "content": "{0}<color=#a16a3b>/{1}</color>"
     },
     {
       "id": "limtochess_final_complete",
@@ -1854,7 +1854,7 @@
     },
     {
       "id": "limtochess_event_effect_pack_random_grade",
-      "content": "Obtain a Tier {0} Pack"
+      "content": "Obtain a random Tier {0} Pack"
     },
     {
       "id": "limtochess_event_effect_pack_keyword_grade",
@@ -1890,7 +1890,7 @@
     },
     {
       "id": "limtochess_event_effect_swap_all_cost_up",
-      "content": "Replace the entire Team with different, random Identities\nUptie Tier carries over; {0} chance for Cost +1"
+      "content": "Replace the entire Team with different, random Identities\nUptie Tier carries over; {0}% chance for Cost +1"
     },
     {
       "id": "limtochess_event_effect_swap_one_random",
@@ -1902,7 +1902,7 @@
     },
     {
       "id": "limtochess_event_effect_pack_grade_open",
-      "content": "Spend {0} Reshuffles left · Obtain a Tier {1} Pack"
+      "content": "Spend {0} Reshuffles left · Obtain a random Tier {1} Pack"
     },
     {
       "id": "limtochess_event_effect_pack_sync_tail",
@@ -1934,7 +1934,7 @@
     },
     {
       "id": "limtochess_event_effect_segment_pool",
-      "content": "Schema {0} Encounters will feature enemies from {1}"
+      "content": "Schema {0} Added"
     },
     {
       "id": "limtochess_event_effect_stage_unlock",
@@ -2622,7 +2622,7 @@
     },
     {
       "id": "limtochess_final_damage_row",
-      "content": "Dmg ที่สร้าง {0} ({1}%) · Dmg ที่รับ {2} · สังหาร {3} · วางทัพ {0} ครั้ง"
+      "content": "Dmg ที่สร้าง {0} ({1}%) · Dmg ที่รับ {2} · สังหาร {3} · วางทัพ {4} ครั้ง"
     },
     {
       "id": "limtochess_final_damage_row_deaths",
@@ -3786,7 +3786,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10116",
-      "content": "Use a Defense Skill instead of Skill 1 if Charge Count is fewer than 7 and HP is at 60%+ after paying the HP cost. Also use a Defense Skill if Charge Count is at 15+ and HP is below 85%"
+      "content": "Use a Defense Skill instead of Skill 1 if Charge Count is fewer than 7 and HP is at 60%+ after paying the HP cost. Also use a Defense Skill if Charge Count is higher than 15 and HP is below 85%"
     },
     {
       "id": "limtochess_defense_identity_condition_10310",
@@ -3810,7 +3810,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10705",
-      "content": "When targeted by an attack, use a Defense Skill if HP is at 60% or less, SP is between -20 and 0 inclusive, and Sinking on self is fewer than 5"
+      "content": "When targeted by an attack, use a Defense Skill if HP is at 60% or higher, SP is between -20 and 0 inclusive, and Sinking on self is fewer than 5"
     },
     {
       "id": "limtochess_defense_identity_condition_11005",
@@ -3830,7 +3830,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_11210",
-      "content": "Use a Defense Skill if HP is at 40% or less and Bloodfeast is available. Otherwise, use a Defense Skill instead of Skill 1 if Ailing Heart is fewer than 3 and this unit has 60%+ HP after paying the Bleed cost"
+      "content": "Use a Defense Skill if HP is below 40% and Bloodfeast is available. Otherwise, use a Defense Skill instead of Skill 1 if Ailing Heart is fewer than 3 and this unit has 60%+ HP after paying the Bleed cost"
     },
     {
       "id": "limtochess_defense_identity_condition_11214",
@@ -3858,7 +3858,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10811",
-      "content": "Use a Defense Skill if either of the 2 Kurokumo Clan allies with the fastest Speed has 70% or less HP and no allies have Defense Power Up"
+      "content": "Use a Defense Skill if either of the 2 fastest Kurokumo Clan allies has 70% or less HP and does not have Defense Power Up"
     },
     {
       "id": "limtochess_defense_identity_condition_10815",
@@ -3866,7 +3866,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10911",
-      "content": "When attacked, use a Defense Skill if another ally has 3+ Bleed"
+      "content": "When targeted by an attack, use a Defense Skill if another ally has 3+ Bleed"
     },
     {
       "id": "limtochess_defense_identity_condition_10917",
@@ -3874,7 +3874,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10410",
-      "content": "When targeted by an attack, use a Defense Skill if this unit will gain fewer than 7 Red Eyes or Penitence this unit's Counter will grant"
+      "content": "When targeted by an attack, use a Defense Skill if this unit will gain fewer than 7 Red Eyes or Penitence its Counter will grant"
     },
     {
       "id": "limtochess_defense_identity_condition_11116",
@@ -3934,7 +3934,7 @@
     },
     {
       "id": "limtochess_buildpower_penalty_hint",
-      "content": "ดูข้อมูลบทลงโทษ"
+      "content": "ดูข้อมูลสิ่งกีดขวาง"
     },
     {
       "id": "limtochess_buildpower_range",
@@ -4099,6 +4099,114 @@
     {
       "id": "limtochess_pass_level_up_popup_name",
       "content": "พาสประดิษฐ์สรรค์สคีมา"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel",
+      "content": "Clash"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_rate",
+      "content": "Clash {0}%"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_predicted",
+      "content": "May Clash"
+    },
+    {
+      "id": "limtochess_egobar_hint_onesided",
+      "content": "Unopp."
+    },
+    {
+      "id": "limtochess_egobar_hint_auto_target",
+      "content": "Auto"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission",
+      "content": "Achievements"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack_item",
+      "content": "+{1} {0}"
+    },
+    {
+      "id": "limtochess_roominfo_retry_label",
+      "content": "Retries"
+    },
+    {
+      "id": "limtochess_roominfo_retry_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_grade_badge",
+      "content": "{0}-{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_joined",
+      "content": "In Team"
+    },
+    {
+      "id": "limtochess_ending_skip",
+      "content": "SKIP"
+    },
+    {
+      "id": "limtochess_rerollrate_title",
+      "content": "Reshuffle Rates"
+    },
+    {
+      "id": "limtochess_rerollrate_desc",
+      "content": "The following are the rates for Identity & E.G.O Reshuffling.\nThe rates have been rounded down to the 2nd decimal point; the actual sum of all rates is 100%."
+    },
+    {
+      "id": "limtochess_rerollrate_head_rate",
+      "content": "Rates"
+    },
+    {
+      "id": "limtochess_map_hardship_run_notice",
+      "content": "※ Obstacles will apply to all Encounters in this Schemacraft run."
+    },
+    {
+      "id": "limtochess_map_levelup_title",
+      "content": "LEVEL UP"
+    },
+    {
+      "id": "limtochess_map_levelup_card_gain",
+      "content": "Lv +{0}"
+    },
+    {
+      "id": "limtochess_rerollrate_head_ego",
+      "content": "E.G.O Tier"
+    },
+    {
+      "id": "limtochess_rerollrate_head_cost",
+      "content": "Identity Cost"
+    },
+    {
+      "id": "limtochess_report_attempt_no",
+      "content": "#{0}"
+    },
+    {
+      "id": "limtochess_report_attempt_title",
+      "content": "Retry"
+    },
+    {
+      "id": "limtochess_battle_dealmeter_title",
+      "content": "Display Damage Dealt Bar"
+    },
+    {
+      "id": "limtochess_battleprep_exit",
+      "content": "Exit"
+    },
+    {
+      "id": "limtochess_confirm_replace_accept",
+      "content": "Replace"
+    },
+    {
+      "id": "limtochess_confirm_replace_decline",
+      "content": "Don't Replace"
+    },
+    {
+      "id": "limtochess_tempt_roll_count",
+      "content": "Die Rolls"
     }
   ]
 }
