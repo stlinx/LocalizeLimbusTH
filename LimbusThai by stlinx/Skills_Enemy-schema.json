@@ -6,15 +6,15 @@
         {
           "level": 1,
           "name": "เคลื่อนผ่านเมฆา",
-          "desc": "[WhenUse] If target has 6+ [Laceration], Coin Power +1",
+          "desc": "[WhenUse] หากเป้าหมายมีค่า [Laceration] 6+ หน่วย แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +2 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [AttackDown]"
+                  "desc": "[OnSucceedAttack] สร้าง [AttackDown] 2 หน่วย"
                 }
               ]
             },
@@ -24,10 +24,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration] (once per Skill)"
+                  "desc": "[OnSucceedAttack] สร้าง [Laceration] 2 หน่วย (มีผลสกิลละครั้ง)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Reuse this Coin (once per Skill)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] ใช้เหรียญนี้ซ้ำ (มีผลสกิลละครั้ง)"
                 }
               ]
             }
@@ -41,15 +41,15 @@
         {
           "level": 1,
           "name": "เมฆหมอง",
-          "desc": "[WhenUse] If target has 6+ [Laceration], Coin Power +1",
+          "desc": "[WhenUse] หากเป้าหมายมีค่า [Laceration] 6+ หน่วย แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 3 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Paralysis]"
+                  "desc": "[OnSucceedAttack] สร้าง [Paralysis] 1 หน่วย"
                 }
               ]
             },
@@ -59,10 +59,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [Laceration] Count (once per Skill)"
+                  "desc": "[OnSucceedAttack] ได้รับจำนวนครั้ง [Laceration] +2 หน่วย (มีผลสกิลละครั้ง)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Reuse this Coin (once per Skill)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] ใช้เหรียญนี้ซ้ำ (มีผลสกิลละครั้ง)"
                 }
               ]
             }
@@ -76,19 +76,19 @@
         {
           "level": 1,
           "name": "บัตโตะ ชิเซย์",
-          "desc": "[WhenUse] Heal 5 SP\n- At 50%- HP, heal 10 SP instead",
+          "desc": "[WhenUse] ฟื้นฟู SP 5 หน่วย\n- เมื่อมี HP 50%- จะฟื้นฟู SP 10 หน่วยแทน",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [SlashTakeDamageUp]"
+                  "desc": "[OnSucceedAttack] สร้าง [SlashTakeDamageUp] 2 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [DefenseDown]"
+                  "desc": "[OnSucceedAttack] สร้าง [DefenseDown] 2 หน่วย"
                 }
               ]
             }
@@ -102,7 +102,7 @@
         {
           "level": 1,
           "name": "คุโมะกิริ",
-          "desc": "Prioritize the target that has the highest [Laceration] Potency\n[WhenUse]\n- Gain +1 Atk Weight and Coin Power +1 for every 50 [SharpSensibility]\n- Deal +([SharpSensibility] Stack)% damage\n[WhenUse] Deal +([Laceration] Potency on the main target)% damage (max 50%)\n[DefeatDuel] Gain 3 [Paralysis], deal -75% damage, and damage dealt by this Skill cannot Stagger the target\n[EndSkillAll] Consume all [SharpSensibility]",
+          "desc": "เล็งเป้าหมายที่มีค่า [Laceration] สูงที่สุดเป็นหลัก\n[WhenUse]\n- น้ำหนักการโจมตีเพิ่มขึ้น +1 ช่อง และแต้มเหรียญเพิ่มขึ้น +1 แต้ม ตามทุก ๆ [SharpSensibility] 50 หน่วย\n- สร้างความเสียหายเพิ่มขึ้น +(ปริมาณ [SharpSensibility])%\n[WhenUse] สร้างความเสียหายเพิ่มขึ้น +(ค่า [Laceration] บนตัวเป้าหมายหลัก)% (สูงสุด 50%)\n[DefeatDuel] ได้รับ [Paralysis] 3 หน่วย, สร้างความเสียหายลดลง -75%, และความเสียหายที่สกิลนี้สร้างจะไม่ทำให้เป้าหมายติดชะงัก\n[EndSkillAll] ผลาญปริมาณ [SharpSensibility] ทั้งหมด",
           "coinlist": [
             {
               "coindescs": [
@@ -110,7 +110,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] สร้าง [Laceration] 3 หน่วย"
                 }
               ]
             },
@@ -120,7 +120,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] สร้าง [Laceration] 3 หน่วย"
                 }
               ]
             },
@@ -130,10 +130,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +3 หน่วย"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target has 5+ [Laceration] Count, activate [Laceration] on target 2 times. Target loses 2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] หากเป้าหมายมีจำนวนครั้ง [Laceration] 5+ หน่วย จะทำให้ [Laceration] บนตัวเป้าหมายทำงาน 2 ครั้ง; จากนั้นเป้าหมายจะเสียจำนวนครั้ง [Laceration] 2 หน่วย"
                 }
               ]
             }
@@ -147,7 +147,7 @@
         {
           "level": 1,
           "name": "อาเมะกิริ",
-          "desc": "[WhenUse] If target has 6+ [Laceration], Coin Power +1",
+          "desc": "[WhenUse] หากเป้าหมายมีค่า [Laceration] 6+ หน่วย แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม",
           "coinlist": [
             {
               "coindescs": [
@@ -155,10 +155,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +2 หน่วย"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [AttackDown]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] สร้าง [AttackDown] 3 หน่วย"
                 }
               ]
             },
@@ -168,7 +168,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] สร้างค่า [Laceration] 2 หน่วย"
                 }
               ]
             },
@@ -178,10 +178,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 3 หน่วย"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target has 10+ [Laceration] Count, activate [Laceration] on target once. Target loses 1 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] หากเป้าหมายมีจำนวนครั้ง [Laceration] 10+ หน่วย จะทำให้ [Laceration] บนตัวเป้าหมายทำงาน 1 ครั้ง; จากนั้นเป้าหมายจะเสียจำนวนครั้ง [Laceration] 1 หน่วย"
                 }
               ]
             }
@@ -195,7 +195,7 @@
         {
           "level": 1,
           "name": "คุโระคุโมะกิริ",
-          "desc": "[WhenUse] If target has 6+ [Laceration], Coin Power +1",
+          "desc": "[WhenUse] หากเป้าหมายมีค่า [Laceration] 6+ หน่วย แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม",
           "coinlist": [
             {
               "coindescs": [
@@ -203,10 +203,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] สร้างค่า [Laceration] 3 หน่วย"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Paralysis]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] สร้าง [Paralysis] 2 หน่วย"
                 }
               ]
             },
@@ -216,7 +216,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +2 หน่วย"
                 }
               ]
             },
@@ -226,10 +226,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +2 หน่วย"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target has 10+ [Laceration] Count, activate [Laceration] on target once. Target loses 1 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] หากเป้าหมายมีจำนวนครั้ง [Laceration] 10+ หน่วย จะทำให้ [Laceration] บนตัวเป้าหมายทำงาน 1 ครั้ง; จากนั้นเป้าหมายจะเสียจำนวนครั้ง [Laceration] 1 หน่วย"
                 }
               ]
             }
@@ -242,8 +242,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "ฉีกมิติ [คุโระคุโมะ]",
-          "desc": "Prioritize the target that has the highest [Laceration] Potency\n[WhenUse]\n- Gain +1 Atk Weight for every 25 [SharpSensibility]\n- Coin Power +1 for every 50 [SharpSensibility]\n- Deal +([SharpSensibility] Stack)% damage\n[WhenUse] Deal +([Laceration] Potency + [Laceration] Count on the main target)% damage (max 100%)\n[DefeatDuel] Gain 4 [Paralysis], deal -75% damage, and damage dealt by this Skill cannot Stagger the target\n[EndSkillAll] Consume all [SharpSensibility]",
+          "name": "ฉีกพื้นที่ [คุโระคุโมะ]",
+          "desc": "เล็งเป้าหมายที่มีค่า [Laceration] สูงที่สุดเป็นหลัก\n[WhenUse]\n- น้ำหนักการโจมตีเพิ่มขึ้น +1 ช่อง ตามทุก ๆ [SharpSensibility] 25 หน่วย\n- แต้มเหรียญเพิ่มขึ้น +1 แต้ม ตามทุก ๆ [SharpSensibility] 50 หน่วย\n- สร้างความเสียหายเพิ่มขึ้น +(ปริมาณ [SharpSensibility])%\n[WhenUse] สร้างความเสียหายเพิ่มขึ้น +(ค่า [Laceration] + จำนวนครั้ง [Laceration] บนตัวเป้าหมายหลัก)% (สูงสุด 100%)\n[DefeatDuel] ได้รับ [Paralysis] 4 หน่วย, สร้างความเสียหายลดลง -75%, และความเสียหายที่สกิลนี้สร้างจะไม่ทำให้เป้าหมายติดชะงัก\n[EndSkillAll] ผลาญปริมาณ [SharpSensibility] ทั้งหมด",
           "flavor": "วิชาดาบที่ถูกสร้างขึ้นโดยหัวหน้าใหญ่ตระกูลสองแห่งแก๊งคุโระคุโมะ แม้การฟาดฟันจะไม่ได้สมบูรณ์แบบ แต่ก็ยังสามารถฉีกมิติได้ชั่วขณะ",
           "coinlist": [
             {
@@ -252,7 +252,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] สร้างค่า [Laceration] 2 หน่วย"
                 }
               ]
             },
@@ -262,7 +262,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +2 หน่วย"
                 }
               ]
             },
@@ -272,7 +272,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration] and +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 2 หน่วย และจำนวนครั้ง [Laceration] +2 หน่วย"
                 }
               ]
             },
@@ -282,7 +282,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target has 5+ [Laceration] Count, activate [Laceration] on target 2 times. Target loses 2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] หากเป้าหมายมีจำนวนครั้ง [Laceration] 5+ หน่วย จะทำให้ [Laceration] บนตัวเป้าหมายทำงาน 2 ครั้ง; จากนั้นเป้าหมายจะเสียจำนวนครั้ง [Laceration] 2 หน่วย"
                 }
               ]
             }
@@ -295,20 +295,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Electromotive Pursuit",
-          "desc": "[WhenUse] Coin Power +1 for every [DogThunder] on self (max 3)\n[WhenUse] Deal +15% damage for every 5 ([Laceration] + [Burst]) on target (max 60%)\n[WhenUse] If target has 3+ [ElectricShock], convert all Coins on this Skill to [SuperCoin]s\n[DefeatDuel] Deal -50% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "ไล่ตามเคลื่อนไฟฟ้า",
+          "desc": "[WhenUse] แต้มเหรียญเพิ่มขึ้น +1 แต้ม ตามทุก ๆ [DogThunder] ที่ตนเองมี (สูงสุด 3 แต้ม)\n[WhenUse] สร้างความเสียหายเพิ่มขึ้น +15% ตามทุก ๆ (ค่า [Laceration] + ค่า [Burst]) 5 หน่วยบนตัวเป้าหมาย (สูงสุด 60%)\n[WhenUse] หากเป้าหมายมี [ElectricShock] 3+ หน่วย จะแปลงเหรียญทั้งหมดของสกิลนี้ให้เป็น [SuperCoin]\n[DefeatDuel] สร้างความเสียหายลดลง -50% และความเสียหายที่สกิลนี้สร้างจะไม่ทำให้เป้าหมายติดชะงัก",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst] next turn"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Burst] 5 หน่วยในเทิร์นถัดไป"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +4 [Burst] Count next turn"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +4 หน่วยในเทิร์นถัดไป"
                 }
               ]
             }
@@ -321,13 +321,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Lightning Rod",
-          "desc": "[WhenUse] Coin Power +1 for every [DogThunder] on self (max 3)\n[WhenUse] Deal +20% damage for every 5 ([Laceration] + [Burst]) on target (max 80%)\n[WhenUse] If target has 3+ [ElectricShock], convert all Coins on this Skill to [SuperCoin]s\n[DefeatDuel] Deal -50% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "สายล่อฟ้า",
+          "desc": "[WhenUse] แต้มเหรียญเพิ่มขึ้น +1 แต้ม ตามทุก ๆ [DogThunder] ที่ตนเองมี (สูงสุด 3 แต้ม)\n[WhenUse] สร้างความเสียหายเพิ่มขึ้น +20% ตามทุก ๆ (ค่า [Laceration] + ค่า [Burst]) 5 หน่วยบนตัวเป้าหมาย (สูงสุด 80%)\n[WhenUse] หากเป้าหมายมี [ElectricShock] 3+ หน่วย จะแปลงเหรียญทั้งหมดของสกิลนี้ให้เป็น [SuperCoin]\n[DefeatDuel] สร้างความเสียหายลดลง -50% และความเสียหายที่สกิลนี้สร้างจะไม่ทำให้เป้าหมายติดชะงัก",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst] and +2 [Burst] Count next turn"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Burst] 5 หน่วย และจำนวนครั้ง [Burst] +2 หน่วยในเทิร์นถัดไป"
                 }
               ]
             },
@@ -347,8 +347,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Red Bolts",
-          "desc": "[WhenUse] Gain +1 Atk Weight for every 2 [ElectricPolePower] on self (max 5)\n[WhenUse] Final Power +1 and deal +10% damage for every [ElectricPolePower] on self (max 10, max 100% respectively)\n[WhenUse] Deal +15% damage for every 5 ([Laceration] + [Burst]) on the main target (max 60%)\n[DefeatDuel] Deal -50% damage and damage dealt by this Skill cannot Stagger the target\n[EndSkill] [ElectricPolePower] expires",
+          "name": "โบลต์แดง",
+          "desc": "[WhenUse] น้ำหนักการโจมตีเพิ่มขึ้น +1 ช่อง ตามทุก ๆ [ElectricPolePower] 2 หน่วยที่ตนเองมี (สูงสุด 5 ช่อง)\n[WhenUse] แต้มปิดท้ายสกิลเพิ่มขึ้น +1 แต้ม และสร้างความเสียหายเพิ่มขึ้น +10% ตามทุก ๆ [ElectricPolePower] ที่ตนเองมี (สูงสุด 10 แต้ม, สูงสุด 100% ตามลำดับ)\n[WhenUse] สร้างความเสียหายเพิ่มขึ้น +15% ตามทุก ๆ (ค่า [Laceration] + ค่า [Burst]) 5 หน่วยบนตัวเป้าหมายหลัก (สูงสุด 60%)\n[DefeatDuel] สร้างความเสียหายเพิ่มขึ้น -50% และความเสียหายที่สกิลนี้สร้างจะไม่ทำให้เป้าหมายติดชะงัก\n[EndSkill] [ElectricPolePower] หมดลง",
           "coinlist": [
             {
               "coindescs": [
@@ -356,7 +356,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 10 [Burst] next turn"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Burst] 10 หน่วยในเทิร์นถัดไป"
                 }
               ]
             },
@@ -366,7 +366,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Burst] Count next turn"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +2 หน่วยในเทิร์นถัดไป"
                 }
               ]
             }
@@ -379,13 +379,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Trash Disposal",
-          "desc": "If target has 4+ [Laceration], Coin Power +1\n[DefeatDuel] Damage dealt by this Skill cannot Stagger the target",
+          "name": "กำจัดขยะ",
+          "desc": "หากเป้าหมายมีค่า [Laceration] 4+ หน่วย แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม\n[DefeatDuel] ความเสียหายที่สกิลนี้สร้างจะไม่ทำให้เป้าหมายติดชะงัก",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 4 [Laceration]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 4 หน่วย"
                 }
               ]
             },
@@ -395,13 +395,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +1 หน่วย"
                 },
                 {
-                  "desc": "On Hit using this Coin, heal 30% of the HP damage dealt"
+                  "desc": "เมื่อโจมตีโดนด้วยเหรียญนี้ จะฟื้นฟู HP เท่ากับ 30% ของความเสียหาย HP ที่สร้าง"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] Reuse this Coin (3 times per Skill)"
+                  "desc": "[OnSucceedAttackHead] ใช้เหรียญนี้ซ้ำ (มีผล 3 ครั้ง/สกิล)"
                 }
               ]
             }
@@ -415,7 +415,7 @@
         {
           "level": 1,
           "name": "333..1973",
-          "desc": "[StartBattle] Gain 4 [Persistent]\n[DefeatDuel] Damage dealt by this Skill cannot Stagger the target",
+          "desc": "[StartBattle] ได้รับ [Persistent] 4 หน่วย\n[DefeatDuel] ความเสียหายที่สกิลนี้สร้างจะไม่ทำให้เป้าหมายติดชะงัก",
           "coinlist": [
             {
               "coindescs": [
@@ -423,7 +423,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Lower user's Stagger Threshold by 5"
+                  "desc": "[OnSucceedAttack] ลดเกจชะงักของผู้ใช้ลง 5 หน่วย"
                 }
               ]
             },
@@ -433,7 +433,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 Bleed Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +3 หน่วย"
                 }
               ]
             }
@@ -446,16 +446,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Night in the Backstreets",
-          "desc": "If target has 2+ [Laceration], Coin Power +1\n[DefeatDuel] Damage dealt by this Skill cannot Stagger the target",
+          "name": "รัตติกาลในแบ็คสตรีทส์",
+          "desc": "หากเป้าหมายมีค่า [Laceration] 2+ หน่วย แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม\n[DefeatDuel] ความเสียหายที่สกิลนี้สร้างจะไม่ทำให้เป้าหมายติดชะงัก",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Heal 8 HP"
+                  "desc": "[OnSucceedAttack] ฟื้นฟู HP 8 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +2 หน่วย"
                 }
               ]
             },
@@ -465,13 +465,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Heal 8 HP"
+                  "desc": "[OnSucceedAttack] ฟื้นฟู HP 8 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Lower user's Stagger Threshold by 8"
+                  "desc": "[OnSucceedAttack] ลดเกจชะงักของผู้ใช้ลง 8 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Activate [Laceration] on the target once (reduce [Laceration] Count by 1)"
+                  "desc": "[OnSucceedAttack] ทำให้ [Laceration] บนตัวเป้าหมายทำงาน 1 ครั้ง (ลดจำนวนครั้ง [Laceration] ลง 1 หน่วย)"
                 }
               ]
             }
@@ -484,16 +484,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "A Necessary Touch",
-          "desc": "[WhenUse] Gain +5 [ChargeRouge] Count\n[WhenUse] If target has 5+ [Laceration], Base Power +1",
+          "name": "เงื้อมสัมผัสจำเป็น",
+          "desc": "[WhenUse] ได้รับจำนวน [ChargeRouge] +5 หน่วย\n[WhenUse] หากเป้าหมายมีค่า [Laceration] 5+ หน่วย แต้มเริ่มต้นสกิลจะเพิ่มขึ้น +1 แต้ม",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +5 [ChargeRouge] Count"
+                  "desc": "[OnSucceedAttack] ได้รับจำนวน [ChargeRouge] +5 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 2 หน่วย"
                 }
               ]
             },
@@ -509,20 +509,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Oh, not quite the style we want.",
-          "desc": "[WhenUse] Gain +3 [ChargeRouge] Count\n[WhenUse] If target has 5+ [Laceration], Coin Power +1",
+          "name": "โอ้ ไม่ใช่สไตล์แบบที่เราต้องการสักเท่าไหร่",
+          "desc": "[WhenUse] ได้รับจำนวน [ChargeRouge] +3 หน่วย\n[WhenUse] หากเป้าหมายมีค่า [Laceration] 5+ หน่วย แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 2 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +2 หน่วย"
                 }
               ]
             }
@@ -535,27 +535,27 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Feedback",
-          "desc": "[WhenUse] Coin Power +1 for every 3 [Laceration] Count on target (max 2)\n[WhenUse] At 10+ [ChargeRouge] Count, consume 10 [ChargeRouge] Count on self to gain Coin Power +1; convert all Coins on this Skill into [SuperCoin]\n[WhenUse] Gain +5 [ChargeRouge] Count",
+          "name": "ฟีดแบ็ก",
+          "desc": "[WhenUse] แต้มเหรียญเพิ่มขึ้น +1 แต้ม ตามทุก ๆ จำนวนครั้ง [Laceration] 3 หน่วยบนตัวเป้าหมาย (สูงสุด 2 แต้ม)\n[WhenUse] เมื่อมีจำนวน [ChargeRouge] 10+ หน่วย จะผลาญจำนวน [ChargeRouge] 10 หน่วยที่ตนเองมี เพื่อทำให้แต้มเหรียญเพิ่มขึ้น +1 แต้ม; แปลงเหรียญทั้งหมดของสกิลนี้ให้กลายเป็น [SuperCoin]\n[WhenUse] ได้รับจำนวน [ChargeRouge] +5 หน่วย",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 3 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 3 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [AttackDown] next turn"
+                  "desc": "[OnSucceedAttack] สร้าง [AttackDown] 2 หน่วยในเทิร์นถัดไป"
                 }
               ]
             }
@@ -568,8 +568,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Directing",
-          "desc": "[WhenUse] Final Power +2 (max 10) and deal +10% damage (max 50%) <color=#ff6000><mark=#ff000040><b><u>for every Le Rouge Signature Sleeve Hem Part that is not destroyed</u></b></mark></color>\n[WinDuel] Consume all [ChargeRouge] Count on self and deal +5% damage for every [ChargeRouge] Count consumed (max 100%)\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "กำกับทิศทาง",
+          "desc": "[WhenUse] แต้มปิดท้ายสกิลเพิ่มขึ้น +2 แต้ม (สูงสุด 10 แต้ม) และสร้างความเสียหายเพิ่มขึ้น +10% (สูงสุด 50%) <color=#ff6000><mark=#ff000040><b><u>ตามทุก ๆ อวัยวะ 'ชายแขนเสื้อซิกเนเจอร์ของเลอ รูจย์' ที่ยังไม่ถูกทำลาย</u></b></mark></color>\n[WinDuel] ผลาญจำนวน [ChargeRouge] ทั้งหมดที่ตนเองมี และสร้างความเสียหายเพิ่มขึ้น +5% ตามทุก ๆ จำนวน [ChargeRouge] ที่ผลาญไป (สูงสุด 100%)\n[DefeatDuel] สร้างความเสียหายลดลง -80% และความเสียหายที่สกิลนี้สร้างจะไม่ทำให้เป้าหมายติดชะงัก",
           "coinlist": [
             {
               "coindescs": [
@@ -577,7 +577,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Laceration] +2 หน่วย"
                 }
               ]
             },
@@ -587,7 +587,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 2 หน่วย"
                 }
               ]
             },
@@ -597,7 +597,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 2 หน่วย"
                 }
               ]
             },
@@ -607,7 +607,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Activate [Laceration] on target once. Target loses 1 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] ทำให้ [Laceration] บนตัวเป้าหมายทำงาน 1 ครั้ง; เป้าหมายเสียจำนวนครั้ง [Laceration] 1 หน่วย"
                 }
               ]
             }
@@ -620,24 +620,24 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Forceful Feedback",
-          "desc": "[WhenUse] Coin Power +1 for every 3 [Laceration] Count on target (max 2)\n[WhenUse] At 10+ [ChargeRouge] Count, consume 10 [ChargeRouge] Count on self to gain Coin Power +1; convert all Coins on this Skill into [SuperCoin]\n[WhenUse] Gain +5 [ChargeRouge] Count\n[WinDuel] Gain +5 [ChargeRouge] Count",
+          "name": "ฟีดแบ็กหนักแน่น",
+          "desc": "[WhenUse] แต้มเหรียญเพิ่มขึ้น +1 แต้ม ตามทุก ๆ จำนวนครั้ง [Laceration] 3 หน่วยบนตัวเป้าหมาย (สูงสุด 2 แต้ม)\n[WhenUse] เมื่อมีจำนวน [ChargeRouge] 10+ หน่วย จะผลาญจำนวน [ChargeRouge] 10 หน่วยที่ตนเองมี เพื่อทำให้แต้มเหรียญเพิ่มขึ้น +1 แต้ม; แปลงเหรียญทั้งหมดของสกิลนี้ให้เป็น [SuperCoin]\n[WhenUse] ได้รับจำนวน [ChargeRouge] +5 หน่วย\n[WinDuel] ได้รับจำนวน [ChargeRouge] +5 หน่วย",
           "flavor": "Just <b>who</b> in their right mind considered this a job well done? Show of hands?",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Laceration] 2 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Binding] next turn"
+                  "desc": "[OnSucceedAttack] สร้าง [Binding] 2 หน่วยในเทิร์นถัดไป"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 10+ [ChargeRouge] Count, consume 10 [ChargeRouge] Count on self to Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] เมื่อมีจำนวน [ChargeRouge] 10+ หน่วย จะผลาญจำนวน [ChargeRouge] 10 หน่วยที่ตนเองมี เพื่อใช้เหรียญนี้ซ้ำ (มีผลสกิลละครั้ง)"
                 }
               ]
             }
@@ -650,8 +650,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Your attention, please! I'd like to announce Le Rouge's branding direction going forward.",
-          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] All other allies gain +10 [ChargeRouge] Count",
+          "name": "กรุณาฟังทางนี้ด้วย! ฉันขอประกาศถึงทิศทางแบรนด์เลอ รูจย์นับจากนี้",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] พันธมิตรอื่นทั้งหมดได้รับจำนวน [ChargeRouge] +10 หน่วย",
           "coinlist": [
             {
               "coindescs": []
@@ -665,8 +665,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Rebranding",
-          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] Turn End: Kill all remaining Le Rouge Senior Staff and gain 1 [RougeManagerInterior] for every Le Rouge Senior Staff killed\n- Gain 1 additional [RougeManagerInterior] Stack for every 25% current HP remaining on the said Le Rouge Senior Staff unit (max 4)\n[EndBattle] Summon 3 Le Rouge Senior Staff next turn",
+          "name": "รีแบรนด์",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] จบเทิร์น: สังหาร 'พนักงานซีเนียร์ เลอ รูจย์' ทั้งหมดที่ยังเหลืออยู่ และได้รับ [RougeManagerInterior] 1 หน่วย ตามทุก ๆ 'พนักงานซีเนียร์ เลอ รูจย์' ที่ถูกกำจัด\n- ได้รับปริมาณ [RougeManagerInterior] เพิ่มเติม 1 หน่วย ตามทุก ๆ HP คงเหลือปัจจุบัน 25% ของตัวละคร 'พนักงานซีเนียร์ เลอ รูจย์' ตัวดังกล่าว (สูงสุด 4 หน่วย)\n[EndBattle] อัญเชิญ 'พนักงานซีเนียร์ เลอ รูจย์' 3 ตัวในเทิร์นถัดไป",
           "coinlist": [
             {
               "coindescs": []
