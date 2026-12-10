@@ -2462,23 +2462,23 @@
     },
     {
       "id": "limtochess_start_topcost_block_hint",
-      "content": " · 코스트 {0} 인격은 {1}명까지"
+      "content": " · Can have up to {1} Cost {0} Identities"
     },
     {
       "id": "limtochess_start_topcost_hint",
-      "content": " · 직접 편성은 코스트 {0} 인격 {1}명까지(자동 편성은 제한 없음)"
+      "content": " · Manual Team can have up to {1} Cost {0} Identities (unlimited for Random Team)"
     },
     {
       "id": "limtochess_sync_cap_unowned_tail",
-      "content": " · 미보유(동기화 {0}단계 상한)"
+      "content": " · Not Owned (Uptie Capped at Tier {0})"
     },
     {
       "id": "limtochess_pack_hover_replace",
-      "content": "지금 {0} 동기화 {1}단계\n→ 이 카드 동기화 {2}단계"
+      "content": "{0} at Uptie {1}\n→ Uptie this card to {2}"
     },
     {
       "id": "limtochess_pack_hover_syncup",
-      "content": "지금 같은 인격 동기화 {0}단계\n→ 동기화 {1}단계"
+      "content": "Same ID; Uptie {0}\n→ Uptie {1}"
     },
     {
       "id": "limtochess_reward_no_target_sync",
@@ -2842,7 +2842,7 @@
     },
     {
       "id": "limtochess_roster_replace_desc",
-      "content": "This Schema allows up to {0} Identities on your team. Recruiting will bring your team to {1} Identities.\nRemoved Identities lose their equipped E.G.O. Some of their Slivers are saved based on their Uptie Tier. The saved Slivers will be applied if you recruit them again."
+      "content": "This Schema allows up to {0} Identities on your team. Recruiting will bring your team to {1} Identities.\nRemoved Identities' Slivers are saved based on their Uptie Tier. The saved Slivers will be applied if you recruit the Sinner again."
     },
     {
       "id": "limtochess_roster_replace_confirm",
@@ -3094,7 +3094,7 @@
     },
     {
       "id": "limtochess_roominfo_section_packs",
-      "content": "ซองพร้อมให้เลือก"
+      "content": "Victory Rewards: ซองพร้อมให้เลือก"
     },
     {
       "id": "limtochess_roominfo_effect_name_reroll_segment",
@@ -3933,6 +3933,10 @@
       "content": "Use a Defense Skill if no ally has Thread Tether"
     },
     {
+      "id": "limtochess_defense_identity_condition_10516",
+      "content": "Use a Defense Skill in place of Skill 1 if this unit does not have Serpent Arm and is not set to gain it next turn"
+    },
+    {
       "id": "limtochess_defense_identity_retreat_support",
       "content": "When Retreat is available through Ishmael's Support effect"
     },
@@ -4125,6 +4129,342 @@
       "content": "พาสเลเวลอัป"
     },
     {
+      "id": "limtochess_egoaim_part_hold",
+      "content": "Hover to open Part Selection"
+    },
+    {
+      "id": "limtochess_egoaim_part_picking",
+      "content": "Selecting Part"
+    },
+    {
+      "id": "limtochess_egoaim_part_closing",
+      "content": "Exiting Part Selection"
+    },
+    {
+      "id": "limtochess_egoaim_part_cancel",
+      "content": "Close"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "content": "Clears"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "content": "Bosses"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "content": "Loadout"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "content": "Cohesion"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "content": "Crafting"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "content": "Obstacles"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BATTLE",
+      "content": "Combat"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001001",
+      "content": "Clear Schema 1 Boss Encounter"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001002",
+      "content": "Clear Schema 2 Boss Encounter"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001003",
+      "content": "Clear Schema 3 Boss Encounter {0} time(s) (cumulative)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001005",
+      "content": "Clear Schema 4 Boss Encounter {0} time(s) (cumulative)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001008",
+      "content": "Clear Schema 5 Boss Encounter {0} time(s) (cumulative)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001012",
+      "content": "Clear Elite Encounter {0} time(s) (cumulative)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001013",
+      "content": "Clear Schema Boss Encounter {0} time(s) (cumulative)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002001",
+      "content": "Clear with Jun as the Final Boss"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002002",
+      "content": "Clear the Final Boss that spawns from choosing \"Music drifting from somewhere. It's got a catchy beat.\" in a Choice Event"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002003",
+      "content": "Clear the Final Boss that spawns from choosing \"The darkness closing in around me. Better take out my PDA and check the time.\" in a Choice Event"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002004",
+      "content": "Clear the Final Boss that spawns from choosing \"The sound of something barking...\" in a Choice Event"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002005",
+      "content": "Clear the Final Boss that spawns from choosing \"Cut through the cumulus.\" in a Choice Event"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002006",
+      "content": "Clear the Final Boss that spawns from choosing \"Follow the lullaby.\" in a Choice Event"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003001",
+      "content": "Clear Schema 5 Boss Encounter with 8+ Burn Keyword IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003002",
+      "content": "Clear Schema 5 Boss Encounter with 8+ Bleed Keyword IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003003",
+      "content": "Clear Schema 5 Boss Encounter with 8+ Tremor Keyword IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003004",
+      "content": "Clear Schema 5 Boss Encounter with 8+ Rupture Keyword IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003005",
+      "content": "Clear Schema 5 Boss Encounter with 8+ Sinking Keyword IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003006",
+      "content": "Clear Schema 5 Boss Encounter with 8+ Poise Keyword IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003007",
+      "content": "Clear Schema 5 Boss Encounter with 8+ Charge Keyword IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003008",
+      "content": "Clear Schema 5 Boss Encounter with 8+ IDs that have 2+ Slash Skills"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003009",
+      "content": "Clear Schema 5 Boss Encounter with 8+ IDs that have 2+ Pierce Skills"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003010",
+      "content": "Clear Schema 5 Boss Encounter with 8+ IDs that have 2+ Blunt Skills"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003011",
+      "content": "Clear Schema 5 Boss Encounter with 6+ \"H Corp.\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003012",
+      "content": "Clear Schema 5 Boss Encounter with 6+ \"The House of Spiders\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003013",
+      "content": "Clear Schema 5 Boss Encounter with 6+ \"Blade Lineage\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003014",
+      "content": "Clear Schema 5 Boss Encounter with 6+ \"Sisyphe\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003015",
+      "content": "Clear Schema 5 Boss Encounter with 4+ \"La Manchaland\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003016",
+      "content": "Clear Schema 5 Boss Encounter with 4+ \"The Thumb\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003017",
+      "content": "Clear Schema 5 Boss Encounter with 3+ \"The Index\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003018",
+      "content": "Clear Schema 5 Boss Encounter with 6+ \"The Middle\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003019",
+      "content": "Clear Schema 5 Boss Encounter with 4+ \"The Ring\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003020",
+      "content": "Clear Schema 5 Boss Encounter with 3+ \"Dawn Office\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003021",
+      "content": "Clear Schema 5 Boss Encounter with 3+ \"Wedge Office\" IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003022",
+      "content": "Clear Schema 5 Boss Encounter {0} time(s) in runs started as Randomized Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003025",
+      "content": "Clear Schema 5 Boss Encounter as a Manual Team with none of the starting IDs having Cost higher than 3"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003026",
+      "content": "Clear Schema 5 Boss at Craftpower lower than the Recommended Craftpower"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003027",
+      "content": "Clear Schema 5 Boss Encounter at 800+ Craftpower"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003028",
+      "content": "Clear Schema 5 Boss Encounter at 1,200+ Craftpower"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003029",
+      "content": "Clear Schema 5 Boss Encounter at 1,500+ Craftpower"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004001",
+      "content": "Clear Schema 5 Boss Encounter with 4+ Uptie 4 IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004002",
+      "content": "Clear Schema 5 Boss Encounter with 6+ Uptie 4 IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004003",
+      "content": "Clear Schema 5 Boss Encounter with 7+ Uptie 4 IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004004",
+      "content": "Clear Schema 5 Boss Encounter with 8+ Uptie 4 IDs in the Team"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005001",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Yi Sang ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005002",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Faust ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005003",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Don Quixote ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005004",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Ryōshū ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005005",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Meursault ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005006",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Hong Lu ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005007",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Heathcliff ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005008",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Ishmael ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005009",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Rodion ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005010",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Sinclair ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005011",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Outis ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005012",
+      "content": "Clear Schema 5 Boss Encounter with an Uptie 4 Gregor ID who has an E.G.O equipped in each of the ZAYIN ~ WAW slots"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005013",
+      "content": "In a single run, clear Schema 5 Boss Encounter after Reshuffling Identities 5 times or more"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005014",
+      "content": "In a single run, clear Schema 5 Boss Encounter after Reshuffling Packs 10 times or more"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005015",
+      "content": "In a single run, clear Schema 5 Boss Encounter after Reshuffling Packs 15 times or more"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005017",
+      "content": "In a single run, clear Schema 5 Boss Encounter after Reshuffling Identities 5 times or more"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005018",
+      "content": "In a single run, clear Schema 5 Boss Encounter after Reshuffling Identities 10 times or more"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005019",
+      "content": "In a single run, clear Schema 5 Boss Encounter after Reshuffling Identities 15 times or more"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005020",
+      "content": "In a single run, clear Schema 5 Boss Encounter without Reshuffling Identities even once"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005025",
+      "content": "Clear Schema 5 Boss Encounter with the Identities from the starting Randomized Team (not counting Backup Units; incompletable if replaced)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005026",
+      "content": "Clear Schema 5 Boss Encounter after choosing [Get on the bus.] choice at the [An Empty Bus Stop] Choice Event"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006001",
+      "content": "Clear Schema 5 Boss Encounter while with Obstacle(s)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006002",
+      "content": "Clear Schema 5 Boss Encounter while with Schema 5's Schema Deformation"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006003",
+      "content": "Clear Schema 5 Boss Encounter while with Obstacle(s) and Schema 5's Schema Deformation"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006004",
+      "content": "Clear up to Schema 5 Boss Encounter without Retries"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007002",
+      "content": "In a single run, defeat at least 30 enemies with the same Identity"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007003",
+      "content": "Clear Schema 5 Boss Encounter with a single Identity dealing 50% or more of the total ally damage dealt in the said Encounter"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007004",
+      "content": "Defeat 3 or more enemies with a single E.G.O use"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007005",
+      "content": "Clear Schema 5 Boss Encounter after using E.G.O 5 or more times"
+    },
+    {
       "id": "limtochess_pass_level_up_popup_name",
       "content": "พาสประดิษฐ์สรรค์สคีมา"
     },
@@ -4217,6 +4557,10 @@
       "content": "ลองใหม่"
     },
     {
+      "id": "limtochess_card_season",
+      "content": "SEASON {0}"
+    },
+    {
       "id": "limtochess_battle_dealmeter_title",
       "content": "แสดงแถบ Dmg ที่สร้าง"
     },
@@ -4235,6 +4579,354 @@
     {
       "id": "limtochess_tempt_roll_count",
       "content": "Die Rolls"
+    },
+    {
+      "id": "limtochess_option_retry_left_label",
+      "content": "Retries:"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment",
+      "content": "Receive Slivers"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_replace_gain",
+      "content": "Replace {0}'s E.G.O · Universal E.G.O Sliver +{1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_fragment",
+      "content": "{0} keeps current E.G.O · Universal E.G.O Sliver +{1}"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_replace",
+      "content": "Replace"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment",
+      "content": "Receive Slivers"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment_desc",
+      "content": "Replace {0}'s E.G.O?\nYou will receive {1} Univ. E.G.O Sliver(s) regardless of your choice."
+    },
+    {
+      "id": "limtochess_ego_choice_warning_fragment",
+      "content": "Unselected E.G.O will be obtained as Univ. E.G.O Sliver(s)."
+    },
+    {
+      "id": "limtochess_notice_ego_fragment_gain",
+      "content": "Obtained {0} Universal E.G.O Sliver(s). (Owned: {1})"
+    },
+    {
+      "id": "limtochess_rest_egofragment_use",
+      "content": "Threadspin E.G.O"
+    },
+    {
+      "id": "limtochess_rest_egofragment_count",
+      "content": "{0} Univ. E.G.O Sliver(s)"
+    },
+    {
+      "id": "limtochess_egogrowth_title",
+      "content": "Threadspin E.G.O"
+    },
+    {
+      "id": "limtochess_egogrowth_desc",
+      "content": "Select an equipped E.G.O and use Universal E.G.O Slivers to Threadspin it to a higher Tier.\nThreadspun Tier will last only for the duration of this Schemacraft run."
+    },
+    {
+      "id": "limtochess_egogrowth_slot_change",
+      "content": "T.Spin {0} ▶ T. Spin {1}"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_max",
+      "content": "T.Spin {0} (Max)"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_cost",
+      "content": "Need {0} Univ. E.G.O Sliver(s)"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_cost_short",
+      "content": "Need {0} Univ. E.G.O Sliver(s) (insufficient)"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": "Already at max Threadspin."
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": "Not enough Universal E.G.O Slivers."
+    },
+    {
+      "id": "limtochess_egogrowth_confirm",
+      "content": "Threadspin"
+    },
+    {
+      "id": "limtochess_egogrowth_close",
+      "content": "Close"
+    },
+    {
+      "id": "limtochess_notice_ego_rolls_used_up",
+      "content": "No more E.G.O Reshuffles."
+    },
+    {
+      "id": "limtochess_ink_start_ego_title",
+      "content": "Randomized E.G.O Loadout"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost",
+      "content": "Cost {0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_sub",
+      "content": "{0} · {1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_kept",
+      "content": "Recruit to Equip"
+    },
+    {
+      "id": "limtochess_ink_start_ego_reroll",
+      "content": "E.G.O Reshuffle"
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource_demand",
+      "content": "Resource Gen. / Req."
+    },
+    {
+      "id": "limtochess_ink_start_ego_info",
+      "content": "· Randomized E.G.O Loadout picks E.G.O at random within a Cost limit of {0}.\n· You can hold up to {1} Randomized E.G.O Loadouts, including the first Reshuffle.\n· E.G.O for Sinners not in the Team will be equipped upon recruitment."
+    },
+    {
+      "id": "limtochess_reward_fragment_syncup",
+      "content": "Select to Uptie"
+    },
+    {
+      "id": "limtochess_ink_start_cost_bonus_info",
+      "content": "· Schema {0} Bonus: Your next Randomized Team Reshuffle will pick Identities at random within a Cost limit of {1}."
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_label",
+      "content": "Univ. E.G.O Slivers"
+    },
+    {
+      "id": "limtochess_event_effect_ego_sinner_pick",
+      "content": "Select an Identity in the Team. Then, from up to {0} E.G.O that matches the Identity, select one to equip."
+    },
+    {
+      "id": "limtochess_event_effect_ego_any_sinner_pick",
+      "content": "Select a Sinner. Then, from up to {0} randomly selected E.G.O of the Sinner, select one to equip."
+    },
+    {
+      "id": "limtochess_event_pick_ego_sinner",
+      "content": "Select the Sinner to equip E.G.O."
+    },
+    {
+      "id": "limtochess_event_pick_ego_any_sinner",
+      "content": "Select the Sinner to receive the E.G.O. E.G.O for unrecruited Sinners will be stored, and will be equipped once they are recruited."
+    },
+    {
+      "id": "limtochess_event_pick_ego_store",
+      "content": "Select E.G.O to store. Recruiting the respective Sinner will automatically equip it."
+    },
+    {
+      "id": "limtochess_event_unrecruited_sinner",
+      "content": "{0} · Unrecruited"
+    },
+    {
+      "id": "limtochess_event_unrecruited",
+      "content": "Unrecruited"
+    },
+    {
+      "id": "limtochess_event_ego_sinner_desc",
+      "content": "Suggests the E.G.O that matches this Identity's Keyword(s)."
+    },
+    {
+      "id": "limtochess_event_ego_equip_now_desc",
+      "content": "Immediately equips the selected E.G.O."
+    },
+    {
+      "id": "limtochess_event_ego_store_desc",
+      "content": "{0} Unrecruited\nEquips upon recruitment."
+    },
+    {
+      "id": "limtochess_event_ego_store_equip_desc",
+      "content": "Select to store. Recruit the Sinner to equip it in the {0} slot."
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_sinner_pick",
+      "content": "Equip E.G.O that matches the Identity"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_any_sinner_pick",
+      "content": "Select Sinner to equip E.G.O"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_use",
+      "content": "Exchange for Univ. ID Slivers"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_rate",
+      "content": "{0} E.G.O Sliver(s) → 1 ID Sliver"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_title",
+      "content": "Exchange for Universal ID Slivers"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_confirm",
+      "content": "Convert {0} Universal E.G.O Slivers into {1} Universal ID Slivers.\nUniversal E.G.O Slivers {2} → {3}\nUniversal ID Slivers {4} → {5}\nSlivers, once converted, cannot be converted back."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_short",
+      "content": "Need {0}+ Universal E.G.O Slivers to exchange."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_unavailable",
+      "content": "Cannot be exchanged at this moment."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_count",
+      "content": "{0} / {1}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_minus",
+      "content": "−"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_plus",
+      "content": "+"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_stored",
+      "content": "Select an equipped or stored E.G.O, and use Universal E.G.O Slivers to Threadspin it to a higher Tier. Upon recruitment, the respective Sinner will equip the E.G.O at the Threadspun Tier.\nThreadspun Tier will last only for the duration of this Schemacraft run."
+    },
+    {
+      "id": "limtochess_egogrowth_slot_stored",
+      "content": "{0} · Stored"
+    },
+    {
+      "id": "limtochess_report_retry_button_label",
+      "content": "Retry"
+    },
+    {
+      "id": "limtochess_report_retry_button_count",
+      "content": "(Remaining: <color=#6F87FF>{0}</color>)"
+    },
+    {
+      "id": "limtochess_event_ego_full_slot_desc",
+      "content": "{0} slot already filled.\nSelect to receive {1} Universal E.G.O Sliver."
+    },
+    {
+      "id": "limtochess_event_ego_full_store_desc",
+      "content": "{0} storage slot already filled.\nSelect to receive {1} Universal E.G.O Sliver."
+    },
+    {
+      "id": "limtochess_event_ego_held_tier_up_desc",
+      "content": "You already have this E.G.O.\nSelect to Threadspin by 1 Tier."
+    },
+    {
+      "id": "limtochess_event_ego_held_max_desc",
+      "content": "You already have this E.G.O, and it is at max Threadspin.\nSelect to receive {1} Universal E.G.O Sliver."
+    },
+    {
+      "id": "limtochess_event_ego_held_max_none_desc",
+      "content": "You already have this E.G.O, and it is at max Threadspin.\nSelect to receive nothing."
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_equip",
+      "content": "Equip"
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_store",
+      "content": "Store"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_choice_desc",
+      "content": "Replace {0}'s E.G.O?\n · Replacing: {1} \"{2}\", convert \"{3}\" into {4} Universal E.G.O Sliver(s)\n · Receive "
+    },
+    {
+      "id": "limtochess_ink_start_reroll_cost",
+      "content": "Bonus COST +{0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_extra_fragment",
+      "content": "Receive as {0}'s E.G.O Slivers · Universal E.G.O Sliver +{1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_label",
+      "content": "Cost"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_value",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_rest_egofragment_label",
+      "content": "Univ. E.G.O Sliver"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_keep",
+      "content": "Cancel"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_pack_desc",
+      "content": "Replace {0}'s E.G.O?\n · Replacing: {1} \"{2}\", convert \"{3}\" into {4} Universal E.G.O Sliver(s)"
+    },
+    {
+      "id": "limtochess_elite_fragments_label_generic",
+      "content": "Univ. Slivers"
+    },
+    {
+      "id": "limtochess_notice_generic_fragment_gain",
+      "content": "Obtained {0} Universal Slivers. (Owned: {1})"
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_gain",
+      "content": "+{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment_count",
+      "content": "E.G.O Sliver +{0}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_generic_label",
+      "content": "Univ. ID Sliver"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_notice",
+      "content": "※ Converted Sliver cannot be reverted."
+    },
+    {
+      "id": "limtochess_ink_pass_claim_all",
+      "content": "Claim All"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_sinner",
+      "content": "Select a Sinner for E.G.O Threadspin."
+    },
+    {
+      "id": "limtochess_egogrowth_back",
+      "content": "To Sinner Selection"
+    },
+    {
+      "id": "limtochess_egogrowth_sinner_head",
+      "content": "Threadspin {0}'s E.G.O."
+    },
+    {
+      "id": "limtochess_egogrowth_cancel",
+      "content": "Cancel"
+    },
+    {
+      "id": "limtochess_egogrowth_ok",
+      "content": "Confirm"
+    },
+    {
+      "id": "limtochess_egogrowth_current_deck",
+      "content": "Review Current Team"
+    },
+    {
+      "id": "limtochess_sideview_focus_badge",
+      "content": "Focusing: {0}"
     }
   ]
 }
