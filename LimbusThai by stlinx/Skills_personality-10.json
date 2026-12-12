@@ -3572,14 +3572,14 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Frontal Swirl [前旋斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (มีผลเทิร์นละครั้ง)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] ได้รับ +1 [Breath] Count",
+          "name": "หมุนกระบี่เบื้องหน้า [前旋斬]",
+          "desc": "หากสกิลนี้ถูกทิ้งจากช่องสกิลซ้ายสุด จะได้รับค่า [Breath] 2 หน่วย และ [SipOfAlcoholAlly] 3 หน่วย (มีผลเทิร์นละครั้ง)\n\n[WhenUse] [Discard] สกิลอื่นในช่องสกิลเดียวกัน\n[WhenUse] ได้รับจำนวนครั้ง [Breath] +1 หน่วย",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] ได้รับ 2 [Breath]"
+                  "desc": "[OnSucceedAttack] ได้รับค่า [Breath] 2 หน่วย"
                 }
               ]
             }
@@ -3587,23 +3587,23 @@
         },
         {
           "level": 2,
-          "name": "Frontal Swirl [前旋斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (มีผลเทิร์นละครั้ง)\n<style=\"highlight\">If this unit's Speed is faster than the target's by 2 or more, Coin Power +1</style>\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] ได้รับ +1 [Breath] Count",
+          "name": "หมุนกระบี่เบื้องหน้า [前旋斬]",
+          "desc": "หากสกิลนี้ถูกทิ้งจากช่องสกิลซ้ายสุด จะได้รับค่า [Breath] 2 หน่วย และ [SipOfAlcoholAlly] 3 หน่วย (มีผลเทิร์นละครั้ง)\nหากความเร็วของตัวละครนี้สูงกว่าเป้าหมายอยู่ 2 หน่วยหรือมากกว่า แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม\n\n[WhenUse] [Discard] สกิลอื่นในช่องสกิลเดียวกัน\n[WhenUse] ได้รับจำนวนครั้ง [Breath] +1 หน่วย",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] สร้าง +1 [Burst] Count</style>"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +1 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max 10%)</style>"
+                  "desc": "[OnStartCoin] สร้างความเสียหายเพิ่มขึ้น +(ค่า [Breath] ที่ตนเองมี x จำนวนครั้ง [Breath] ที่ตนเองมี)% (สูงสุด 10%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] ได้รับ 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] ได้รับค่า [Breath] 2 หน่วย"
                 }
               ]
             }
@@ -3611,23 +3611,23 @@
         },
         {
           "level": 4,
-          "name": "Frontal Swirl [前旋斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (มีผลเทิร์นละครั้ง)\nIf this unit's Speed is faster than the target's by 2 or more, Coin Power +1\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] Final Power +1 for every 4 ([Breath] Potency on self + [Burst] Potency on target) (max 3)</style>\n[WhenUse] ได้รับ +1 [Breath] Count",
+          "name": "หมุนกระบี่เบื้องหน้า [前旋斬]",
+          "desc": "หากสกิลนี้ถูกทิ้งจากช่องสกิลซ้ายสุด จะได้รับค่า [Breath] 2 หน่วย และ [SipOfAlcoholAlly] 3 หน่วย (มีผลเทิร์นละครั้ง)\nหากความเร็วของตัวละครนี้สูงกว่าเป้าหมายอยู่ 2 หน่วยหรือมากกว่า แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม\n\n[WhenUse] [Discard] สกิลอื่นในช่องสกิลเดียวกัน\n[WhenUse] แต้มปิดท้ายสกิลเพิ่มขึ้น +1 แต้ม ตามทุก ๆ (ค่า [Breath] ที่ตนเองมี + ค่า [Burst] บนตัวเป้าหมาย) 4 หน่วย (สูงสุด 3 แต้ม)\n[WhenUse] ได้รับจำนวนครั้ง [Breath] +1 หน่วย",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง <style=\"highlight\">+2</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +2 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max <style=\"highlight\">20%</style>)"
+                  "desc": "[OnStartCoin] สร้างความเสียหายเพิ่มขึ้น +(ค่า [Breath] ที่ตนเองมี x จำนวนครั้ง [Breath] ที่ตนเองมี)% (สูงสุด 20%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] ได้รับ 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] ได้รับค่า [Breath] 2 หน่วย"
                 }
               ]
             }
@@ -3640,30 +3640,30 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunklaim [取]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (มีผลเทิร์นละครั้ง)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] ได้รับ 2 [Breath]",
+          "name": "มึนเมาคว้าชิง [取]",
+          "desc": "หากสกิลนี้ถูกทิ้งจากช่องสกิลซ้ายสุด จะได้รับ [SipOfAlcoholAlly] 4 หน่วย; และได้รับ [Agility] 1 หน่วยในเทิร์นถัดไป (มีผลเทิร์นละครั้ง)\n\n[WhenUse] [Discard] สกิลอื่นในช่องสกิลเดียวกัน\n[WhenUse] ได้รับค่า [Breath] 2 หน่วย",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +1 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] ได้รับ 1 [Breath]"
+                  "desc": "[OnSucceedAttack] ได้รับค่า [Breath] 1 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง 1 [Burst]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Burst] 1 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] เมื่อมี [SipOfAlcoholAlly] 4+ หน่วย จะใช้เหรียญนี้ซ้ำ (มีผลสกิลละครั้ง)"
                 }
               ]
             }
@@ -3671,30 +3671,30 @@
         },
         {
           "level": 2,
-          "name": "Drunklaim [取]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (มีผลเทิร์นละครั้ง)\n<style=\"highlight\">If this unit's Speed is higher than the target's, Clash Power +(Speed difference) (max 4)</style>\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] ได้รับ 2 [Breath]",
+          "name": "มึนเมาคว้าชิง [取]",
+          "desc": "หากสกิลนี้ถูกทิ้งจากช่องสกิลซ้ายสุด จะได้รับ [SipOfAlcoholAlly] 4 หน่วย; และได้รับ [Agility] 1 หน่วยในเทิร์นถัดไป (มีผลเทิร์นละครั้ง)\nหากความเร็วของตัวละครนี้สูงกว่าเป้าหมาย แต้มแคลชสกิลจะเพิ่มขึ้น +(ค่าความเร็วที่ต่างกัน) แต้ม (สูงสุด 4 แต้ม)\n\n[WhenUse] [Discard] สกิลอื่นในช่องสกิลเดียวกัน\n[WhenUse] ได้รับค่า [Breath] 2 หน่วย",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +1 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] ได้รับ <style=\"highlight\">2</style> [Breath]"
+                  "desc": "[OnSucceedAttack] ได้รับค่า [Breath] 2 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง 1 [Burst]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Burst] 1 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] เมื่อมี [SipOfAlcoholAlly] 4+ หน่วย จะใช้เหรียญนี้ซ้ำ (มีผลสกิลละครั้ง)"
                 }
               ]
             }
@@ -3702,30 +3702,30 @@
         },
         {
           "level": 4,
-          "name": "Drunklaim [取]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (มีผลเทิร์นละครั้ง)\nIf this unit's Speed is higher than the target's, Clash Power +(Speed difference) (max 4)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] At 6+ ([Breath] Potency on self + [Burst] Potency on target), Coin Power +1</style>\n[WhenUse] ได้รับ 2 [Breath]",
+          "name": "มึนเมาคว้าชิง [取]",
+          "desc": "หากสกิลนี้ถูกทิ้งจากช่องสกิลซ้ายสุด จะได้รับ [SipOfAlcoholAlly] 4 หน่วย; และได้รับ [Agility] 1 หน่วยในเทิร์นถัดไป (มีผลเทิร์นละครั้ง)\nหากความเร็วของตัวละครนี้สูงกว่าเป้าหมาย แต้มแคลชสกิลจะเพิ่มขึ้น +(ค่าความเร็วที่ต่างกัน) แต้ม (สูงสุด 4 แต้ม)\n\n[WhenUse] [Discard] สกิลอื่นในช่องสกิลเดียวกัน\n[WhenUse] เมื่อมี (ค่า [Breath] ที่ตนเองมี + ค่า [Burst] บนตัวเป้าหมาย) 6+ หน่วย แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม\n[WhenUse] ได้รับค่า [Breath] 2 หน่วย",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง <style=\"highlight\">+2</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +2 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] ได้รับ 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] ได้รับค่า [Breath] 2 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง 1 [Burst]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Burst] 1 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] เมื่อมี [SipOfAlcoholAlly] 4+ หน่วย จะใช้เหรียญนี้ซ้ำ (มีผลสกิลละครั้ง)"
                 }
               ]
             }
@@ -3739,35 +3739,35 @@
         {
           "level": 3,
           "name": "วิชาจบชีพสะบั้นกายสมบูรณ์ [眞鎭終斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [ResultEnhancement] and 6 [SipOfAlcoholAlly] (มีผลเทิร์นละครั้ง)\nIf this unit's Speed is higher than the target's by 2 or more, Coin Power +1\n\n[TurnStartBattle] If no Skill Slot has \"ปล่อยกายเคลื่อนใต้ฤทธิ์น้ำจันฑ์\" and this unit has both [Hoegwangbanjo] and [DrunkAwakeningAlly], replace this Skill with \"ปล่อยกายเคลื่อนใต้ฤทธิ์น้ำจันฑ์\" (once per turn; prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard)\n[BeforeUse] If this unit has [DrunkAwakeningAlly], use \"Ultimate วิชาจบชีพสะบั้นกายสมบูรณ์\" instead (มีผลเทิร์นละครั้ง)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] At 6+ ([Breath] Potency on self + [Burst] Potency on target), Coin Power +1\n[WhenUse] If this unit has [SamjaeGeombeop], Final Power +1 and convert all Coins into [SuperCoin]s\n[WhenUse] ได้รับ 3 [Breath]",
+          "desc": "หากสกิลนี้ถูกทิ้งจากช่องสกิลซ้ายสุด จะได้รับ [ResultEnhancement] 2 หน่วย และ [SipOfAlcoholAlly] 6 หน่วย (มีผลเทิร์นละครั้ง)\nหากความเร็วของตัวละครนี้สูงกว่าเป้าหมายอยู่ 2 หน่วยหรือมากกว่า แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม\n\n[TurnStartBattle] หากไม่มีช่องสกิลใดที่มีสกิล \"ปล่อยกายเคลื่อนใต้ฤทธิ์น้ำจันฑ์\" และตัวละครนี้มีทั้ง [Hoegwangbanjo] กับ [DrunkAwakeningAlly] จะแทนที่สกิลนี้ด้วยสกิล \"ปล่อยกายเคลื่อนใต้ฤทธิ์น้ำจันฑ์\" (มีผลเทิร์นละครั้ง; ให้ความสำคัญกับสกิลที่อยู่แถวล่างของช่องสกิลซ้ายสุดบนกระดานสกิลเป็นหลัก)\n[BeforeUse] หากตัวละครนี้มี [DrunkAwakeningAlly] จะใช้สกิล \"สุดยอดวิชาจบชีพสะบั้นกายสมบูรณ์\" แทน (มีผลเทิร์นละครั้ง)\n\n[WhenUse] [Discard] สกิลอื่นในช่องสกิลเดียวกัน\n[WhenUse] เมื่อมี (ค่า [Breath] ที่ตนเองมี + ค่า [Burst] บนตัวเป้าหมาย) 6+ หน่วย แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม\n[WhenUse] หากตัวละครนี้มี [SamjaeGeombeop] แต้มปิดท้ายสกิลจะเพิ่มขึ้น +1 แต้ม และแปลงเหรียญทั้งหมดให้เป็น [SuperCoin]\n[WhenUse] ได้รับค่า [Breath] 3 หน่วย",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +1 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +1 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Deal +30% damage"
+                  "desc": "สร้างความเสียหายเพิ่มขึ้น +30%"
                 },
                 {
-                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max 60%)"
+                  "desc": "[OnStartCoin] สร้างความเสียหายเพิ่มขึ้น +(ค่า [Breath] ที่ตนเองมี x จำนวนครั้ง [Breath] ที่ตนเองมี)% (สูงสุด 60%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] ได้รับ 2 [Breath]"
+                  "desc": "[OnSucceedAttack] ได้รับค่า [Breath] 2 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] สร้างความเสียหายธาตุอัตตา เท่ากับ 10% ของความเสียหายสุดท้ายที่เหรียญนี้สร้าง"
                 }
               ]
             }
@@ -3776,35 +3776,35 @@
         {
           "level": 4,
           "name": "วิชาจบชีพสะบั้นกายสมบูรณ์ [眞鎭終斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [ResultEnhancement] and 6 [SipOfAlcoholAlly] (มีผลเทิร์นละครั้ง)\nIf this unit's Speed is higher than the target's by 2 or more, Coin Power +1\n\n[TurnStartBattle] If no Skill Slot has \"ปล่อยกายเคลื่อนใต้ฤทธิ์น้ำจันฑ์\" and this unit has both [Hoegwangbanjo] and [DrunkAwakeningAlly], replace this Skill with \"ปล่อยกายเคลื่อนใต้ฤทธิ์น้ำจันฑ์\" (once per turn; prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard)\n[BeforeUse] If this unit has [DrunkAwakeningAlly], use \"Ultimate วิชาจบชีพสะบั้นกายสมบูรณ์\" instead (มีผลเทิร์นละครั้ง)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on target) (max 2)</style>\n[WhenUse] If this unit has [SamjaeGeombeop], Final Power +1 and convert all Coins into [SuperCoin]s\n[WhenUse] ได้รับ 3 [Breath]",
+          "desc": "หากสกิลนี้ถูกทิ้งจากช่องสกิลซ้ายสุด จะได้รับ [ResultEnhancement] 2 หน่วย และ [SipOfAlcoholAlly] 6 หน่วย (มีผลเทิร์นละครั้ง)\nหากความเร็วของตัวละครนี้สูงกว่าเป้าหมายอยู่ 2 หน่วยหรือมากกว่า แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม\n\n[TurnStartBattle] หากไม่มีช่องสกิลใดที่มีสกิล \"ปล่อยกายเคลื่อนใต้ฤทธิ์น้ำจันฑ์\" และตัวละครนี้มีทั้ง [Hoegwangbanjo] กับ [DrunkAwakeningAlly] จะแทนที่สกิลนี้ด้วยสกิล \"ปล่อยกายเคลื่อนใต้ฤทธิ์น้ำจันฑ์\" (มีผลเทิร์นละครั้ง; ให้ความสำคัญกับสกิลที่อยู่แถวล่างของช่องสกิลซ้ายสุดบนกระดานสกิลเป็นหลัก)\n[BeforeUse] หากตัวละครนี้มี [DrunkAwakeningAlly] จะใช้สกิล \"สุดยอดวิชาจบชีพสะบั้นกายสมบูรณ์\" แทน (มีผลเทิร์นละครั้ง)\n\n[WhenUse] [Discard] สกิลอื่นในช่องสกิลเดียวกัน\n[WhenUse] แต้มเหรียญเพิ่มขึ้น +1 แต้ม ตามทุก ๆ (ค่า [Breath] ที่ตนเองมี + ค่า [Burst] บนตัวเป้าหมาย) 6 หน่วย (สูงสุด 2 แต้ม)\n[WhenUse] หากตัวละครนี้มี [SamjaeGeombeop] แต้มปิดท้ายสกิลจะเพิ่มขึ้น +1 แต้ม และแปลงเหรียญทั้งหมดให้เป็น [SuperCoin]\n[WhenUse] ได้รับค่า [Breath] 3 หน่วย",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง <style=\"highlight\">+2</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +2 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] สร้าง +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +1 หน่วย"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Deal +<style=\"highlight\">40</style>% damage"
+                  "desc": "สร้างความเสียหายเพิ่มขึ้น +40%"
                 },
                 {
-                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max <style=\"highlight\">100%</style>)"
+                  "desc": "[OnStartCoin] สร้างความเสียหายเพิ่มขึ้น +(ค่า [Breath] ที่ตนเองมี x จำนวนครั้ง [Breath] ที่ตนเองมี)% (สูงสุด 100%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] ได้รับ 2 [Breath]"
+                  "desc": "[OnSucceedAttack] ได้รับค่า [Breath] 2 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] สร้างความเสียหายธาตุอัตตา เท่ากับ 20% ของความเสียหายสุดท้ายที่เหรียญนี้สร้าง"
                 }
               ]
             }
@@ -3817,16 +3817,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunken Shadowwalking [醉影步]",
-          "desc": "[StartBattle] [Discard] the other Skill in the same Skill Slot\n\n[OnSucceedEvade] ได้รับ 1 [Agility] next turn (มีผลเทิร์นละครั้ง)\n\n[OnBattleEnd] Consume [SamjaeGeombeop] to heal 8 SP (มีผลเทิร์นละครั้ง)\n- If this unit was already at max SP when healing SP due to this effect, gain 1 [SlashResultUp] next turn",
+          "name": "ย่างกายในเงามืดอย่างมัวเมา [醉影步]",
+          "desc": "[StartBattle] [Discard] สกิลอื่นในช่องสกิลเดียวกัน\n\n[OnSucceedEvade] ได้รับ [Agility] 1 หน่วยในเทิร์นถัดไป (มีผลเทิร์นละครั้ง)\n\n[OnBattleEnd] ผลาญ [SamjaeGeombeop] เพื่อฟื้นฟู SP 8 หน่วย (มีผลเทิร์นละครั้ง)\n- หากตัวละครนี้มี SP เต็มอยู่แล้วในตอนที่ฟื้นฟู SP ผ่านเอฟเฟกต์นี้ จะได้รับ [SlashResultUp] 1 หน่วยในเทิร์นถัดไป",
           "coinlist": [
             {}
           ]
         },
         {
           "level": 4,
-          "name": "Drunken Shadowwalking [醉影步]",
-          "desc": "<style=\"highlight\">If this unit's Speed is faster than the attacker's by 2 or more, Coin Power +1</style>\n[StartBattle] [Discard] the other Skill in the same Skill Slot\n\n[OnSucceedEvade] ได้รับ 1 [Agility] next turn (มีผลเทิร์นละครั้ง)\n\n[OnBattleEnd] Consume [SamjaeGeombeop] to heal 8 SP (มีผลเทิร์นละครั้ง)\n- If this unit was already at max SP when healing SP due to this effect, gain 1 [SlashResultUp] next turn",
+          "name": "ย่างกายในเงามืดอย่างมัวเมา [醉影步]",
+          "desc": "หากความเร็วของตัวละครนี้สูงกว่าเป้าหมายอยู่ 2 หน่วยหรือมากกว่า แต้มเหรียญจะเพิ่มขึ้น +1 แต้ม\n[StartBattle] [Discard] สกิลอื่นในช่องสกิลเดียวกัน\n\n[OnSucceedEvade] ได้รับ [Agility] 1 หน่วยในเทิร์นถัดไป (มีผลเทิร์นละครั้ง)\n\n[OnBattleEnd] ผลาญ [SamjaeGeombeop] เพื่อฟื้นฟู SP 8 หน่วย (มีผลเทิร์นละครั้ง)\n- หากตัวละครนี้มี SP เต็มอยู่แล้วในตอนที่ฟื้นฟู SP ผ่านเอฟเฟกต์นี้ จะได้รับ [SlashResultUp] 1 หน่วยในเทิร์นถัดไป",
           "coinlist": [
             {}
           ]
@@ -3838,8 +3838,8 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Ultimate วิชาจบชีพสะบั้นกายสมบูรณ์ [眞-眞鎭終斬]",
-          "desc": "External effects cannot trigger this Skill to be Reused\n\n[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max 2)\n[WhenUse] Deal +50% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] ได้รับ 4 [Breath]\n\n[EndSkill] Consume all [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly]\n[EndSkill] ได้รับ [Hoegwangbanjo] (once per Encounter)",
+          "name": "สุดยอดวิชาจบชีพสะบั้นกายสมบูรณ์ [眞-眞鎭終斬]",
+          "desc": "เอฟเฟกต์ภายนอกไม่สามารถทำให้สกิลนี้เกิดการใช้ซ้ำได้\n\n[WhenUse] แต้มปิดท้ายสกิลเพิ่มขึ้น +1 แต้ม ตามทุก ๆ (ค่า [Breath] ที่ตนเองมี + ค่า [Burst] บนตัวเป้าหมายทั้งหมดของการโจมตีนี้) 6 หน่วย (สูงสุด 2 แต้ม)\n[WhenUse] สร้างความเสียหายแก่เป้าหมายหลักเพิ่มขึ้น +50% ตามทุก ๆ น้ำหนักการโจมตีที่เกินกว่าปริมาณเป้าหมายจริง (ในการเผชิญหน้าเพ่งเล็ง จะนับจากชิ้นส่วนอวัยวะ)\n[WhenUse] ได้รับค่า [Breath] 4 หน่วย\n\n[EndSkill] ผลาญ [Agility], [SamjaeGeombeop], และ [DrunkAwakeningAlly] ทั้งหมด\n[EndSkill] ได้รับ [Hoegwangbanjo] (มีผล 1 ครั้ง/การเผชิญหน้า)",
           "coinlist": [
             {
               "coindescs": [
@@ -3847,14 +3847,14 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin] If this unit has:\n- [Agility]: Deal +([Agility] on self x 20)% damage to the main target (max 60%)\n- [SamjaeGeombeop]: This Coin gains Final Power +3\n- [DrunkAwakeningAlly]: +0.3 to the main target's Slash Resist. until Attack End",
-                  "summary": "[OnStartCoin] If this unit has [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly], deal more damage, gain Final Power, and weaken the main target against Slash, respectively"
+                  "desc": "[OnStartCoin] หากตัวละครนี้มี:\n- [Agility]: สร้างความเสียหายแก่เป้าหมายหลักเพิ่มขึ้น +([Agility] ที่ตนเองมี x 20)% (สูงสุด 60%)\n- [SamjaeGeombeop]: เหรียญนี้มีแต้มปิดท้ายสกิลเพิ่มขึ้น +3 แต้ม\n- [DrunkAwakeningAlly]: ตัวคูณความต้านทานประเภทฟันของเป้าหมายหลักเพิ่มขึ้น +0.3 หน่วยจนกว่าจะโจมตีเสร็จสิ้น",
+                  "summary": "[OnStartCoin] หากตัวละครนี้มี [Agility], [SamjaeGeombeop], และ [DrunkAwakeningAlly]; สร้างความเสียหายเพิ่มขึ้น, แต้มปิดท้ายสกิลเพิ่มขึ้น, และตัวคูณความต้านทานประเภทฟันเพิ่มขึ้น (ตามลำดับ)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] สร้าง 5 [Burst] and +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Burst] 5 หน่วย และจำนวนครั้ง [Burst] +3 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] สร้างความเสียหายธาตุอัตตา เท่ากับ 10% ของความเสียหายสุดท้ายที่เหรียญนี้สร้าง"
                 }
               ]
             }
@@ -3862,8 +3862,8 @@
         },
         {
           "level": 4,
-          "name": "Ultimate วิชาจบชีพสะบั้นกายสมบูรณ์ [眞-眞鎭終斬]",
-          "desc": "External effects cannot trigger this Skill to be Reused\n\n[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max <style=\"highlight\">4</style>)\n[WhenUse] Deal +50% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] ได้รับ 4 [Breath]\n\n[EndSkill] Consume all [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly]\n[EndSkill] ได้รับ [Hoegwangbanjo] (once per Encounter)",
+          "name": "สุดยอดวิชาจบชีพสะบั้นกายสมบูรณ์ [眞-眞鎭終斬]",
+          "desc": "เอฟเฟกต์ภายนอกไม่สามารถทำให้สกิลนี้เกิดการใช้ซ้ำได้\n\n[WhenUse] แต้มปิดท้ายสกิลเพิ่มขึ้น +1 แต้ม ตามทุก ๆ (ค่า [Breath] ที่ตนเองมี + ค่า [Burst] บนตัวเป้าหมายทั้งหมดของการโจมตีนี้) 6 หน่วย (สูงสุด 4 แต้ม)\n[WhenUse] สร้างความเสียหายแก่เป้าหมายหลักเพิ่มขึ้น +50% ตามทุก ๆ น้ำหนักการโจมตีที่เกินกว่าปริมาณเป้าหมายจริง (ในการเผชิญหน้าเพ่งเล็ง จะนับจากชิ้นส่วนอวัยวะ)\n[WhenUse] ได้รับค่า [Breath] 4 หน่วย\n\n[EndSkill] ผลาญ [Agility], [SamjaeGeombeop], และ [DrunkAwakeningAlly] ทั้งหมด\n[EndSkill] ได้รับ [Hoegwangbanjo] (มีผล 1 ครั้ง/การเผชิญหน้า)",
           "coinlist": [
             {
               "coindescs": [
@@ -3871,14 +3871,14 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin] If this unit has:\n- [Agility]: Deal +([Agility] on self x <style=\"highlight\">30</style>)% damage to the main target (max 60%)\n- [SamjaeGeombeop]: This Coin gains Final Power +<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]: +<style=\"highlight\">0.5</style> to the main target's Slash Resist. until Attack End",
-                  "summary": "[OnStartCoin] If this unit has [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly], deal more damage, gain Final Power, and weaken the main target against Slash, respectively"
+                  "desc": "[OnStartCoin] หากตัวละครนี้มี:\n- [Agility]: สร้างความเสียหายแก่เป้าหมายหลักเพิ่มขึ้น +([Agility] ที่ตนเองมี x 30)% (สูงสุด 60%)\n- [SamjaeGeombeop]: เหรียญนี้มีแต้มปิดท้ายสกิลเพิ่มขึ้น +4 แต้ม\n- [DrunkAwakeningAlly]: ตัวคูณความต้านทานประเภทฟันของเป้าหมายหลักเพิ่มขึ้น +0.5 หน่วยจนกว่าจะโจมตีเสร็จสิ้น",
+                  "summary": "[OnStartCoin] หากตัวละครนี้มี [Agility], [SamjaeGeombeop], และ [DrunkAwakeningAlly]; สร้างความเสียหายเพิ่มขึ้น, แต้มปิดท้ายสกิลเพิ่มขึ้น, และตัวคูณความต้านทานประเภทฟันเพิ่มขึ้น (ตามลำดับ)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] สร้าง 5 [Burst] and +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Burst] 5 หน่วย และจำนวนครั้ง [Burst] +3 หน่วย"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] สร้างความเสียหายธาตุอัตตา เท่ากับ 20% ของความเสียหายสุดท้ายที่เหรียญนี้สร้าง"
                 }
               ]
             }
@@ -3892,8 +3892,8 @@
         {
           "level": 3,
           "name": "ปล่อยกายเคลื่อนใต้ฤทธิ์น้ำจันฑ์ [醉睡浪浪]",
-          "desc": "This Skill cannot be affected by [Discard]\n\n[BeforeUse] If this unit does not have [DrunkAwakeningAlly], replace this Skill with \"วิชาจบชีพสะบั้นกายสมบูรณ์\"\n\n[WhenUse] Clash Power +(# of types of negative effects on the main target / 2) (max 2)\n[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max 3)\n[WhenUse] Deal +20% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] ได้รับ 6 [Breath]\n[WhenUse] ได้รับ 1 [Agility] next turn\n\n[EndSkill] Consume all [Hoegwangbanjo] and [DrunkAwakeningAlly]",
-          "flavor": "The Drunken Palm's secret art and crowning technique. Only two souls in the City are said to have inherited it.",
+          "desc": "สกิลนี้ไม่ได้รับผลจากเอฟเฟกต์ [Discard]\n\n[BeforeUse] หากตัวละครนี้ไม่มี [DrunkAwakeningAlly] จะแทนที่สกิลนี้ด้วยสกิล \"วิชาจบชีพสะบั้นกายสมบูรณ์\"\n\n[WhenUse] แต้มแคลชสกิลเพิ่มขึ้น +(ประเภทสถานะผิดปกติบนตัวเป้าหมายหลัก / 2) แต้ม (สูงสุด 2 แต้ม)\n[WhenUse] แต้มเหรียญเพิ่มขึ้น +1 แต้ม ตามทุก ๆ (ค่า [Breath] ที่ตนเองมี + ค่า [Burst] บนตัวเป้าหมายทั้งหมดของการโจมตีนี้) 6 หน่วย (สูงสุด 3 แต้ม)\n[WhenUse] สร้างความเสียหายแก่เป้าหมายหลักเพิ่มขึ้น +20% ตามทุก ๆ น้ำหนักการโจมตีที่เกินกว่าปริมาณเป้าหมายจริง (ในการเผชิญหน้าเพ่งเล็ง จะนับจากชิ้นส่วนอวัยวะ)\n[WhenUse] ได้รับค่า [Breath] 6 หน่วย\n[WhenUse] ได้รับ [Agility] 1 หน่วยในเทิร์นถัดไป\n\n[EndSkill] ผลาญ [Hoegwangbanjo] และ [DrunkAwakeningAlly] ทั้งหมด",
+          "flavor": "ศาสตร์วิชาลับและเทคนิคระดับเพชรยอดมงกุฎของวิธีหมัดเมา ว่ากันว่ามีเพียงสองคนทั่วนครเท่านั้นที่ได้สืบทอดวิชานี้",
           "coinlist": [
             {
               "coindescs": [
@@ -3901,7 +3901,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] สร้าง +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +3 หน่วย"
                 }
               ]
             },
@@ -3911,7 +3911,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] สร้าง 5 [Burst]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Burst] 5 หน่วย"
                 }
               ]
             },
@@ -3921,13 +3921,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin]\n- Deal +40% damage to the main target\n- This Coin gains Final Power +3\n- +0.3 to the main target's Slash Resist. until Attack End"
+                  "desc": "[OnStartCoin]\n- สร้างความเสียหายแก่เป้าหมายหลักเพิ่มขึ้น +40%\n- เหรียญนี้มีแต้มปิดท้ายสกิลเพิ่มขึ้น +3 แต้ม\n- ตัวคูณความต้านทานประเภทฟันของเป้าหมายหลักเพิ่มขึ้น +0.3 หน่วยจนกว่าจะโจมตีเสร็จสิ้น"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] สร้างความเสียหายธาตุอัตตา เท่ากับ 10% ของความเสียหายสุดท้ายที่เหรียญนี้สร้าง"
                 },
                 {
-                  "desc": "[OnSucceedAttack] สร้าง 1 [Vulnerable] next turn"
+                  "desc": "[OnSucceedAttack] สร้าง [Vulnerable] 1 หน่วยในเทิร์นถัดไป"
                 }
               ]
             }
@@ -3936,8 +3936,8 @@
         {
           "level": 4,
           "name": "ปล่อยกายเคลื่อนใต้ฤทธิ์น้ำจันฑ์ [醉睡浪浪]",
-          "desc": "This Skill cannot be affected by [Discard]\n\n[BeforeUse] If this unit does not have [DrunkAwakeningAlly], replace this Skill with \"วิชาจบชีพสะบั้นกายสมบูรณ์\"\n\n[WhenUse] Clash Power +(<style=\"highlight\"># of types of negative effects on the main target</style>) (max 2)\n[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max <style=\"highlight\">4</style>)\n[WhenUse] Deal +<style=\"highlight\">40%</style> damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] ได้รับ 6 [Breath]\n[WhenUse] ได้รับ <style=\"highlight\">2</style> [Agility] next turn\n\n[EndSkill] Consume all [Hoegwangbanjo] and [DrunkAwakeningAlly]",
-          "flavor": "The Drunken Palm's secret art and crowning technique. Only two souls in the City are said to have inherited it.",
+          "desc": "สกิลนี้ไม่ได้รับผลจากเอฟเฟกต์ [Discard]\n\n[BeforeUse] หากตัวละครนี้ไม่มี [DrunkAwakeningAlly] จะแทนที่สกิลนี้ด้วยสกิล \"วิชาจบชีพสะบั้นกายสมบูรณ์\"\n\n[WhenUse] แต้มแคลชสกิลเพิ่มขึ้น +(<style=\"highlight\">ประเภทสถานะผิดปกติบนตัวเป้าหมายหลัก</style>) แต้ม (สูงสุด 2 แต้ม)\n[WhenUse] แต้มเหรียญเพิ่มขึ้น +1 แต้ม ตามทุก ๆ (ค่า [Breath] ที่ตนเองมี + ค่า [Burst] บนตัวเป้าหมายทั้งหมดของการโจมตีนี้) 6 หน่วย (สูงสุด 4 แต้ม)\n[WhenUse] สร้างความเสียหายแก่เป้าหมายหลักเพิ่มขึ้น +40% ตามทุก ๆ น้ำหนักการโจมตีที่เกินกว่าปริมาณเป้าหมายจริง (ในการเผชิญหน้าเพ่งเล็ง จะนับจากชิ้นส่วนอวัยวะ)\n[WhenUse] ได้รับค่า [Breath] 6 หน่วย\n[WhenUse] ได้รับ [Agility] 2 หน่วยในเทิร์นถัดไป\n\n[EndSkill] ผลาญ [Hoegwangbanjo] และ [DrunkAwakeningAlly] ทั้งหมด",
+          "flavor": "ศาสตร์วิชาลับและเทคนิคระดับเพชรยอดมงกุฎของวิธีหมัดเมา ว่ากันว่ามีเพียงสองคนทั่วนครเท่านั้นที่ได้สืบทอดวิชานี้",
           "coinlist": [
             {
               "coindescs": [
@@ -3945,7 +3945,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] สร้าง <style=\"highlight\">+4</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] สร้างจำนวนครั้ง [Burst] +4 หน่วย"
                 }
               ]
             },
@@ -3955,7 +3955,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] สร้าง 5 [Burst]"
+                  "desc": "[OnSucceedAttack] สร้างค่า [Burst] 5 หน่วย"
                 }
               ]
             },
@@ -3965,13 +3965,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin]\n- Deal +<style=\"highlight\">60%</style> damage to the main target\n- This Coin gains Final Power +<style=\"highlight\">4</style>\n- +<style=\"highlight\">0.5</style> to the main target's Slash Resist. until Attack End"
+                  "desc": "[OnStartCoin]\n- สร้างความเสียหายแก่เป้าหมายหลักเพิ่มขึ้น +60%\n- เหรียญนี้มีแต้มปิดท้ายสกิลเพิ่มขึ้น +4 แต้ม\n- ตัวคูณความต้านทานประเภทฟันของเป้าหมายหลักเพิ่มขึ้น +0.5 หน่วยจนกว่าจะโจมตีเสร็จสิ้น"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] สร้างความเสียหายธาตุอัตตา เท่ากับ 20% ของความเสียหายสุดท้ายที่เหรียญนี้สร้าง"
                 },
                 {
-                  "desc": "[OnSucceedAttack] สร้าง 1 [Vulnerable] next turn"
+                  "desc": "[OnSucceedAttack] สร้าง [Vulnerable] 1 หน่วยในเทิร์นถัดไป"
                 }
               ]
             }
