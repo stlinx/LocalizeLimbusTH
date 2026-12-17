@@ -1023,6 +1023,622 @@
                     ]
                 }
             ]
+        },
+    {
+      "id": 502101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Frontal Swirl (前旋斬)",
+          "desc": "[WhenUse] Gain 5 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                }
+              ]
+            }
+          ]
         }
-    ]
+      ]
+    },
+    {
+      "id": 502102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Way of the Open-throat Chugging (咽道酒)",
+          "desc": "[WhenUse] Gain +3 [Breath] Count",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Waterfall (落酒)",
+          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 3)\n[WhenUse] Gain 5 [Breath]\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +3 [Laceration] Count"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Drunklaim (取)",
+          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 3)\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the target (max 20%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Reuse this Coin once</color></mark></b></u> (once per Skill)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "True Decapitation Deathblow (眞鎭終斬)",
+          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>If the main target has [DrunkBlood]</color></mark></b></u>, convert all Coins of this Skill to [SuperCoin]s\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the main target (max 100%)"
+                },
+                {
+                  "desc": "Deal +10% damage for every 1 [DrunkBlood] on target (max 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Deal (([DrunkBlood] on target x 5)% of this Coin's final damage) Lust damage"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Drunken Shadowwalking (醉影步)",
+          "desc": "[WhenUse] Base Power +3 <color=#ff6000><mark color=#ff000040><b><u>for every other surviving ally</color></mark></b></u> (max 12)\n[OnSucceedEvade] Gain 3 [Breath]\n[EndBattle] Gain +2 [Breath] Count",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Make Ready for the Snake Hunt!",
+          "desc": "[SupportAlly]\nTargets the <color=#ff6000><mark color=#ff000040><b><u>Heishou Pack - Si</color></mark></b></u> ally with the lowest HP (cancel this Skill if there is no target)\n[CantChangeTarget]\n[EndSkill] If the target is an ally, <color=#ff6000><mark color=#ff000040><b><u>apply 5 [Vulnerable] to the target</color></mark></b></u>",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Frontal Swirl (前旋斬)",
+          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 4)\n[WhenUse] Gain 1 [SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Waterfall (落酒)",
+          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 4)\n[WhenUse] Gain 1 [SipOfAlcoholJin]\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +3 [Laceration] Count"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Drunklaim (取)",
+          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 4)\n[WhenUse] Gain 1 [SipOfAlcoholJin]\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Deal +1% damage for every ([Laceration] Potency + [Laceration] Count) on the target (max 40%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Reuse this Coin once</color></mark></b></u> (once per Skill)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "True Decapitation Deathblow (眞鎭終斬)",
+          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>If the main target has [DrunkBlood]</color></mark></b></u>, convert all Coins of this Skill to [SuperCoin]s\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the main target (max 100%)"
+                },
+                {
+                  "desc": "Deal +10% damage for every 1 [DrunkBlood] on target (max 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Deal (([DrunkBlood] on target x 5)% of this Coin's final damage) Lust damage"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ultimate True Decapitation Deathblow (眞-眞鎭終斬)",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>This Skill prioritizes Jia Xichun</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>During the turn this unit has this Skill equipped, gain 1 [ResultReduction] when hit by Attack Skills (max 7)</color></mark></b></u>\n[WhenUse] If this unit has [DrunkIntoxication], Final Power +1 and deal +30% damage\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target\n[EndSkill] Remove this unit's [DrunkIntoxication] and end the current turn",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the main target (max 100%)"
+                },
+                {
+                  "desc": "Deal +10% damage for every 1 [DrunkBlood] on target (max 50%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 10 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Deal (([DrunkBlood] on target x 10)% of this Coin's final damage) Lust damage"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Intoxicated Leaning (醉靠)",
+          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>Gain 1300 Shield</u></b></mark></color> and remove [DrunkShieldTurn]\n(Shield gained from this effect does not expire at Turn End)\n[WhenUse] Gain 6 [Breath] Potency and +6 [Breath] Count",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Drunken Returning Strike (醉回攻)",
+          "desc": "[DuelCounter]\n[WhenUse] If target has [DrunkBlood], deal +50% damage",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [SlashResistDown] next turn"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Deal (([DrunkBlood] on target x 5)% of this Coin's final damage) Lust damage"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Elongating Arm (伸長腕)",
+          "desc": "[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on target) (max 2)\n[WhenUse] Gain +4 [Breath] Count",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 4 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] If target has [BurstPoison], inflict +2 [Burst] Count"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Gnawing Serpent Arm (蛇噛腕)",
+          "desc": "[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on target) (max 3)\n[WhenUse] Gain 4 [Breath] Potency",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] If target has [BurstPoison], inflict 2 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Serpent's Shadowed Puncture (陰擊貫蛇)",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>If this unit has [SnakeStance] and target has [BurstPoison], this Skill becomes an Unclashable Skill</color></mark></b></u>\n[WhenUse] Final Power +2 for every 6 ([Breath] Potency on self + [Burst] Potency on target) (max 10)\n[WinDuel] Inflict +2 [Burst] Count and gain +2 [Breath] Count",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Deal +25% damage for every [SnakeStance] on self (max 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 8 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Consume 3 [BurstPoison] for every [SnakeStance] on self"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict [BurstPoison]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Observe for a Chance",
+          "desc": "[CanDuelGuard]\n[StartBattle] Gain 3 [SnakeStance] (once per Skill)\n[WhenUse] Final Power +1 for every 4 [Burst] on target (max 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Serpentine Sweep",
+          "desc": "[WhenUse] Final Power +1 and deal +15% damage for every 4 total sum of [Burst] Potency on all targets (max 5 / 75%)\n[DefeatDuel] Deal -75% damage and damage dealt by this Skill cannot Stagger the target",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict +2 [Burst] Count"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 15 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict [BurstPoison]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Consume all [BurstPoison] on target"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Equilibrium of Breaths [調息]",
+          "desc": "[WhenUse] Inflict +2 [Burst] Count\n[WhenUse] Apply 5 [Breath] and +3 [Breath] Count on all Sinners",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 6 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Might in Accord [助力]",
+          "desc": "[SupportAlly]\n[CantChangeTarget]\nThis Skill targets <color=#ff6000><mark color=#ff000040><b><u>the Sinner with the earliest Deployment order that is not immobilized[TabExplain]</color></mark></b></u>\n[EndSkill] If target is an ally, apply 2 [AttackDmgUp] and 3 [AttackUp] ",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Formbreaker [破毀]",
+          "desc": "[WhenUse] Inflict +2 [Burst] Count\n[WhenUse] Apply 5 [Breath] and +3 [Breath] Count on all Sinners",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 6 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 4 [VulnerableShieldChun]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
+          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>This Skill targets the Night Drifter</color></mark></b></u>\n[WhenUse] Inflict +2 [Burst] Count\n[WhenUse] Gain 10 [Breath] and +2 [Breath] Count\n[StartDuel] This unit has 100% chance to flip Heads",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 7 [Burst] and +2 [Burst] Count"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 4 [Vulnerable] next turn"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Deal +300% damage"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

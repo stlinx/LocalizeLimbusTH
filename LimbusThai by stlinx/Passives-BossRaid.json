@@ -176,6 +176,75 @@
       "id": 502001,
       "name": "สนับสนุนกระสุนพยัคฆ์ร้ายข่วน",
       "desc": "เริ่มเทิร์น: ได้รับ [Vulnerable] 3 หน่วย\nจบเทิร์น: เติมเสบียง [BulletPropellantSpecial] ให้กับเหลยเหิง\n\nหากตัวละครนี้ถูกกำจัด 'เหลยเหิง' จะได้รับ [Vulnerable] 1 หน่วยในเทิร์นถัดไป"
+    },
+    {
+      "id": 502101,
+      "name": "To fell a serpent, strike first at its head.",
+      "desc": "Every few turns, <color=#ff6000><mark color=#ff000040><b><u>use the \"Make Ready for the Snake Hunt!\" Skill</u></b></mark></color> on 1 surviving <color=#ff6000><mark color=#ff000040><b><u>Heishou Pack - Si</u></b></mark></color> ally\n\nTurn End of the said turn: If the <color=#ff6000><mark color=#ff000040><b><u>targeted Heishou Pack - Si ally is defeated</u></b></mark></color>, Night Drifter gains 1 [DrunkTeacher]\n- Turn Start: Apply [DrunkTeaching] equal to this unit's [DrunkTeacher] to each Sinner that does not have [DrunkTeaching]\n\n<color=#ff6000><mark color=#ff000040><b><u>If the Heishou Pack - Si unit targeted by the Night Drifter is not defeated, the said unit uses the \"Serpentine Sweep\" Skill next turn</u></b></mark></color>\n- Turn End: If the said Heishou Pack - Si unit is Staggered, it recovers from Stagger at the next Turn Start\n\nAt 60% HP or less, enter a new Phase\n- If this unit is Staggered, recover from Stagger\n- [DrunkTeaching] gained in Phase 1 carries over to the next phase",
+      "flavor": "Is it hard to recall your training outside our lessons?"
+    },
+    {
+      "id": 502102,
+      "name": "River of Blooddrops (血滴成河)",
+      "desc": "Turn End: Activates if at least 1 Sinner has 10+ [Laceration] \n\n- For each Sinner that has [Laceration], consume 5 of their [Laceration] Potency to inflict 1 [DrunkBlood] on the said Sinner (3 times per turn per Sinner; does not activate for Sinners that have max [DrunkBlood]; apply in descending order of [Laceration] Potency)"
+    },
+    {
+      "id": 502103,
+      "name": "Night Drifter of the Drunken Palm - Former Ten Blades of the East",
+      "desc": "Take -30% damage from [Combustion], [Laceration], [Vibration], and [Sinking]\n\nSP does not drop below -15\n\nGain the Fixed Panic attribute\nTurn End: At -15 SP, raise SP to 45"
+    },
+    {
+      "id": 502104,
+      "name": "Reflectrial",
+      "desc": "At 10+ Clashes against the same target, randomly gain or lose Clash Power by (current Clash Count / 10) (rounded down)"
+    },
+    {
+      "id": 502201,
+      "name": "Coiling in Wait",
+      "desc": "Prioritizes the Sinner with the lowest HP (if HP is equal among Sinners, prioritizes the Sinner with the fastest Speed)\n\n<color=#ff6000><mark color=#ff000040><b><u>The target of the Night Drifter's \"Make Ready for the Snake Hunt!\" Skill</color></mark></b></u> uses \"Serpentine Sweep\" on Sinners <color=#ff6000><mark color=#ff000040><b><u>next turn</color></mark></b></u>",
+      "flavor": "The snake lies in wait for the opportunity to strike. One must sever its head before the moment arrives."
+    },
+    {
+      "id": 502202,
+      "name": "Heishou",
+      "desc": "Take -30% damage from [Combustion], [Laceration], [Vibration], and [Sinking]\n\nGain the [PanicChangeLock] attribute\nTurn End: If this unit is in Panic, reset SP to 0"
+    },
+    {
+      "id": 502301,
+      "name": "River of Blooddrops (血滴成河)",
+      "desc": "Turn End: Activates if at least 1 Sinner has 10+ [Laceration] \n\n- For each Sinner that has [Laceration], consume 5 of their [Laceration] Potency to inflict 1 [DrunkBlood] on the said Sinner (3 times per turn per Sinner; does not activate for Sinners that have max [DrunkBlood]; apply in descending order of [Laceration] Potency)"
+    },
+    {
+      "id": 502302,
+      "name": "Night Drifter of the Drunken Palm - Former Ten Blades of the East",
+      "desc": "Take -30% damage from [Combustion], [Laceration], [Vibration], and [Sinking]\n\nSP does not drop below -15\n\nGain the Fixed Panic attribute\nTurn End: At -15 SP, raise SP to 45"
+    },
+    {
+      "id": 502303,
+      "name": "Reflectrial",
+      "desc": "At 10+ Clashes against the same target, randomly gain or lose Clash Power by (current Clash Count / 10) (rounded down)"
+    },
+    {
+      "id": 502304,
+      "name": "A Fine Gourd of Wine",
+      "desc": "Turn Start: At max [SipOfAlcoholJin], consume 3 [SipOfAlcoholJin] to gain [DrunkAwakeningHard] and <color=#ff6000><mark color=#ff000040><b><u>heal 10 SP for every 10% missing HP on self</u></b></mark></color>"
+    },
+    {
+      "id": 502305,
+      "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
+      "desc": "Encounter Start & Phase Transition: Heal to 30 SP and <color=#ff6000><mark color=#ff000040><b><u>equip the \"Intoxicated Leaning (醉靠)\" Skill</color></mark></b></u>\n\nAt 0 [DrunkShieldTurn], <color=#ff6000><mark color=#ff000040><b><u>equip the \"Intoxicated Leaning (醉靠)\" Skill</color></mark></b></u>\n- The Shield from this Skill <color=#ff6000><mark color=#ff000040><b><u>lasts until the next Turn End after this Skill is used</color></mark></b></u>. If Shield remains at the next Turn End, <color=#ff6000><mark color=#ff000040><b><u>this unit gains 1 [DrunkIntoxication] and Shield is removed</color></mark></b></u>\n- If the Shield from this Skill is <color=#ff6000><mark color=#ff000040><b><u>fully broken</color></mark></b></u>, <color=#ff6000><mark color=#ff000040><b><u>end the turn and this unit gains 2 [Vulnerable] next turn</color></mark></b></u>\n\nIf Shield is removed or broken, this unit gains 3 [DrunkShieldTurn] and 1 [DrunkEmpty] next turn\n\nTurn End of the turn this unit gains [DrunkEmpty]: Remove [DrunkEmpty]; then, next turn, <color=#ff6000><mark color=#ff000040><b><u>fix this unit's Speed at 1, and prioritize Jia Xichun as the target of \"Ultimate True Decapitation Deathblow\"</color></mark></b></u>\n- <color=#ff6000><mark color=#ff000040><b><u>If this Skill targets Jia Xichun, target cannot be redirected</color></mark></b></u>",
+      "flavor": "*swig* There is a certain poetry to it, for a name plucked from the air!"
+    },
+    {
+      "id": 40004401,
+      "name": "The Family Hierarch",
+      "desc": "This unit's SP is fixed at 45\n\n<color=#ff6000><mark color=#ff000040><b><u>The Night Drifter does not target this unit except during certain patterns</u></b></mark></color>",
+      "flavor": "Listen well to this final word of advice, my pupil—my Lady Hierarch. Leaders of men come in many forms. Some lead but a small band with the bond of camaraderie. Others rally people around a common ideal or a creed. Others still bring their followers together through faith and religion.\n\nThen there are those who must shoulder more than anyone else. These are leaders who seek to bring order through the art of statecraft, as rulers of the land. Thus you must remember that as Family Hierarch, you shall be counted among those who rule."
+    },
+    {
+      "id": 40004402,
+      "name": "Plastered Sleep, Unrestrained Ripples - Spring [醉睡浪浪-春]",
+      "desc": "Upon entering the Encounter for the first time, this unit gains Min and Max Speed +15, and equips <color=#ff6000><mark color=#ff000040><b><u>the \"Equilibrium of Breaths\" Skill</color></mark></b></u> additionally\n\nIf the Night Drifter has equipped a Skill that gains <color=#ff6000><mark color=#ff000040><b><u>Shield</color></mark></b></u>, or if the Night Drifter already has <color=#ff6000><mark color=#ff000040><b><u>Shield</color></mark></b></u>, equip <color=#ff6000><mark color=#ff000040><b><u>the \"Formbreaker\" Skill</color></mark></b></u>\n\nIf the Night Drifter <color=#ff6000><mark color=#ff000040><b><u>equips \"Ultimate True Decapitation Deathblow\"</color></mark></b></u>, fix this unit's Speed to 1, and equip <color=#ff6000><mark color=#ff000040><b><u>\"Plastered Sleep, Unrestrained Ripples\"</color></mark></b></u>"
     }
   ]
 }
