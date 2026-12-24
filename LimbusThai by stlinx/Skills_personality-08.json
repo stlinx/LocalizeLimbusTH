@@ -3099,6 +3099,300 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1081701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Threading",
+          "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[WhenUse] Gain +6 [ChargeNoirAlly] Count (2 times per turn)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 1 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 1 [ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Consume 4 [Agility] on self to Reuse this Coin (once per Skill)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Threading",
+          "desc": "<style=\"highlight\">If this unit's Speed is faster than the target's, Clash Power +(Speed difference / 2) (max 3, rounded down)</style>\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[WhenUse] Gain +6 [ChargeNoirAlly] Count (2 times per turn)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">2</style> [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 1 [ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Consume 4 [Agility] on self to Reuse this Coin (once per Skill)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Threading",
+          "desc": "If this unit's Speed is faster than the target's, Clash Power +<style=\"highlight\">(Speed difference)</style> (max 3)\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Final Power +1 and deal +20% damage</style>\n[WhenUse] Gain +6 [ChargeNoirAlly] Count (2 times per turn)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 1 [ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Consume 4 [Agility] on self to Reuse this Coin (once per Skill)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Chainstitch and Lockstitch",
+          "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n\n[WinDuel] Gain 1 [Agility] next turn",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                }
+              ]
+            },
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Chainstitch and Lockstitch",
+          "desc": "<style=\"highlight\">If this unit's Speed is faster than the target's by 2 or more, Coin Power +1</style>\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n\n[WinDuel] Gain 1 [Agility] next turn",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict +1 [Vibration] Count</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Chainstitch and Lockstitch",
+          "desc": "If this unit's Speed is faster than the target's by 2 or more, Coin Power +1\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +40% damage</style>\n\n[WinDuel] Gain 1 [Agility] next turn",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +<style=\"highlight\">2</style> [Vibration] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "2-needle Bottom Coverstitch Rainbow Overlock",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n\n[WhenUse] Consume 5 [ChargeNoirAlly] Count to gain Coin Power +1\n[WhenUse] At 2+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +10% damage\n[WhenUse] Gain 1 [Agility] next turn (once per turn)\n[WhenUse] At 12+ [CompressedCylinderIgnition], apply the following effects (once per turn):\n- Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)\n- Final Power +1\n- Convert all Coins into [SuperCoin]\n- The final Coin gains Final Power +4\n- The final Coin attacks all targets of the attack\n- [EndSkill] Consume 12 [CompressedCylinderIgnition]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain +4 [ChargeNoirAlly] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +1 [Vibration] Count"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "2-needle Bottom Coverstitch Rainbow Overlock",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n\n[WhenUse] Consume 5 [ChargeNoirAlly] Count to gain Coin Power +1\n[WhenUse] Coin Power +1 and deal +10% damage <style=\"highlight\">for every 2 [ChargeNoirAlly] Potency on self (max 2 and 20%, respectively)</style>\n[WhenUse] Gain 1 [Agility] next turn (once per turn)\n[WhenUse] At 12+ [CompressedCylinderIgnition], apply the following effects (once per turn):\n- Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)\n- Final Power +1\n- Convert all Coins into [SuperCoin]\n- The final Coin gains Final Power +4\n- The final Coin attacks all targets of the attack\n- [EndSkill] Consume 12 [CompressedCylinderIgnition]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain +4 [ChargeNoirAlly] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +<style=\"highlight\">2</style> [Vibration] Count"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Revving Up",
+          "desc": "[DuelCounter]\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n[StartBattle] Gain 1 [Agility] next turn (once per turn)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain +2 [ChargeNoirAlly] Count"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Revving Up",
+          "desc": "[DuelCounter]\n<style=\"highlight\">If this unit's Speed is faster than the target's by 2 or more, Coin Power +1</style>\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n[StartBattle] Gain 1 [Agility] next turn (once per turn)\n<style=\"highlight\">[BeforeUse] At 12+ [CompressedCylinderIgnition], use \"2-needle Bottom Coverstitch Rainbow Overlock\" instead (once per turn)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain +2 [ChargeNoirAlly] Count"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Revving Up",
+          "desc": "[DuelCounter]\nIf this unit's Speed is faster than the target's by 2 or more, Coin Power +1\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n[StartBattle] Gain 1 [Agility] next turn (once per turn)\n[BeforeUse] At 12+ [CompressedCylinderIgnition], use \"2-needle Bottom Coverstitch Rainbow Overlock\" instead (once per turn)\n\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain +2 [ChargeNoirAlly] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict +1 [Vibration] Count</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

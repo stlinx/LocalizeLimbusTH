@@ -286,6 +286,102 @@
           "simpleDesc": "สร้างความเสียหายธาตุตะกละใส่ศัตรู 1 ตัวแบบสุ่ม"
         }
       ]
+    },
+    {
+      "id": 9314,
+      "name": "Obey My Oversight, Please",
+      "desc": "Allies' Plus Coin Skills: Gain Coin Power +(8 / # of Coins) (gains at least 1 Coin Power, includes E.G.O Skills; rounded down)\n\nAllies' Minus Coin Skills: Gain Final Power +(8 / # of Coins) (gains at least 1 Final Power, includes E.G.O Skills; rounded down)\n\nOn Hit using Blunt Skills, inflict 1 [DefenseDown]\nBlunt Skills deal +50% damage against enemy Shield\n\nCombat End: Launch <noparse>Tanned Prisoner</noparse> at 1 random enemy and deal 30~120 Blunt damage\n- Repeat the above effect (current Turn Count) times (max 6)\n\nCombat End: Inflict 1 [RestrictDeniedExtreme] on the enemy that dealt the most damage to allies\nCombat End: At 3+ (sum of [RestrictDeniedExtreme] on all enemies), the Overseer enters the Encounter. Then, on all enemies, it deals 360~1080 Blunt damage, inflicts 2 [Vulnerable] next turn, and removes [RestrictDeniedExtreme] on all targets (2 times per Encounter)",
+      "simpleDesc": [
+        {
+          "abilityID": 9314,
+          "simpleDesc": "Inflict [DefenseDown]"
+        },
+        {
+          "abilityID": 93141,
+          "simpleDesc": "Deal more damage against Shield"
+        },
+        {
+          "abilityID": 93142,
+          "simpleDesc": "Launch Tanned Prisoner"
+        },
+        {
+          "abilityID": 93143,
+          "simpleDesc": "Inflict [RestrictDeniedExtreme]"
+        },
+        {
+          "abilityID": 93144,
+          "simpleDesc": "Enter the Overseer"
+        }
+      ]
+    },
+    {
+      "id": 9315,
+      "name": "Whip Sword of the Crimson God",
+      "desc": "Allies' Plus Coin Skills: Gain Coin Power +(8 / # of Coins) (gains at least 1 Coin Power, includes E.G.O Skills; rounded down)\n\nAllies' Minus Coin Skills: Gain Final Power +(8 / # of Coins) (gains at least 1 Final Power, includes E.G.O Skills; rounded down)\n\n<Le Rouge> allies gain the following effects:\n- For every 1% missing HP, take -1% damage (max -80%) and Base Attack Skills deal +1% damage\n- Units that have [BuffetSinclair] gain Base Skill Final Power +1\n- On Lust A-Reson., lose 10% HP and gain Final Power +2\n\nThe Identity with the earliest Deployment Order gains the following effects:\n- On Hit using a Pierce Base Attack Skill that gains or consumes [Charge] Count or Unique Charge, inflict 1 [BuffetSwordMirror]\n  · Skills that inflict [Laceration] Potency, Count, or Unique Bleed inflict 2 [BuffetSwordMirror] instead\n- On the Skill's final Coin Hit, if the main target has max [BuffetSwordMirror], deal Lust damage equal to (10 + [Laceration] Potency / 2)% of the final damage (rounded up). Then, [BuffetSwordMirror] expires\n\n[Haute Couture::The Crimson God of Le Rouge exclusive effect]\n- Upon entering the Encounter for the first time, gain 3 [BuffetSinclair]",
+      "simpleDesc": [
+        {
+          "abilityID": 9315,
+          "simpleDesc": "Take less damage, deal more damage"
+        },
+        {
+          "abilityID": 93151,
+          "simpleDesc": "Lose HP, gain Final Power"
+        },
+        {
+          "abilityID": 93152,
+          "simpleDesc": "Inflict [BuffetSwordMirror]"
+        },
+        {
+          "abilityID": 93153,
+          "simpleDesc": "Deal Lust damage to the main target"
+        },
+        {
+          "abilityID": 93154,
+          "simpleDesc": "Gain [BuffetSinclair]"
+        }
+      ]
+    },
+    {
+      "id": 9316,
+      "name": "Liberated Voice",
+      "desc": "Allies' Plus Coin Skills: Gain Coin Power +(8 / # of Coins) (gains at least 1 Coin Power, includes E.G.O Skills; rounded down)\n\nAllies' Minus Coin Skills: Gain Final Power +(8 / # of Coins) (gains at least 1 Final Power, includes E.G.O Skills; rounded down)\n\nEncounter Start: Apply 30 [UnresolvedFeelingsMirror] on all allies (including Backup Units)\n\nApply 1 [BirdFree] on 1 random ally on the field\n\nInflict 6 [WarinessMirror] on all enemies",
+      "simpleDesc": [
+        {
+          "abilityID": 9316,
+          "simpleDesc": "Apply [UnresolvedFeelingsMirror]"
+        },
+        {
+          "abilityID": 93161,
+          "simpleDesc": "Apply [BirdFree]"
+        },
+        {
+          "abilityID": 93162,
+          "simpleDesc": "Inflict [WarinessMirror]"
+        }
+      ]
+    },
+    {
+      "id": 9317,
+      "name": "Sisyphean Bible",
+      "desc": "Allies' Plus Coin Skills: Gain Coin Power +(8 / # of Coins) (gains at least 1 Coin Power, includes E.G.O Skills; rounded down)\n\nAllies' Minus Coin Skills: Gain Final Power +(8 / # of Coins) (gains at least 1 Final Power, includes E.G.O Skills; rounded down)\n\nOn Clash Win using a Base Skill that inflicts [Vibration] Potency, Count, or Unique Tremor, trigger [Switch_Vibration] into [VibrationFocusing] on the main target, then trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1 (once per turn per target)\n- This effect does not activate if the target has Unique Tremors other than [VibrationFocusing] (except [FusionVibration])\n\nOn Clash Win using a Base Skill that consumes or gains [Charge] Count or Unique Charge, trigger [VibrationExplosion] once (once per Skill, 3 times per turn)\n\n<Sisyphe> allies gain the following effects:\n- A-Reson Skills deal +(# of Skills in the A-Reson. chain x 4)% damage (max 28%)\n  · <Le Noir> allies deal +(# of Skills in the A-Reson. chain x 7)% damage instead (max 49%)\n\n<Le Noir> allies gain the following effects:\n- On Skill Use, for every 2 [ChargeNoirAlly] Potency, gain Final Power +1 and deal +8% damage (max 5, 40% respectively)\n- When this unit takes damage that drops its HP to 33% or lower for the first time in this Encounter, HP does not drop below 33%; then, immediately gain Shield equal to 25% of this unit's max HP (once per Identity per Encounter)",
+      "simpleDesc": [
+        {
+          "abilityID": 9317,
+          "simpleDesc": "Trigger [Switch_Vibration] into [VibrationFocusing]; then, trigger [VibrationExplosion]"
+        },
+        {
+          "abilityID": 93171,
+          "simpleDesc": "Trigger [VibrationExplosion]"
+        },
+        {
+          "abilityID": 93172,
+          "simpleDesc": "Deal more damage"
+        },
+        {
+          "abilityID": 93173,
+          "simpleDesc": "Gain Final Power, deal more damage, and gain Shield"
+        }
+      ]
     }
   ]
 }

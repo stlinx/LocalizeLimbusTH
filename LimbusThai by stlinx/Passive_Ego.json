@@ -705,6 +705,29 @@
       "name": "คลื่นกำเนิดจากหยาดน้ำตามังกร [龍淚成濤]",
       "desc": "(3) สกิลพื้นฐานของตัวตน <บรรดาผู้ปกครอง> และ <บรรดาข้ารับใช้> มีแต้มปิดท้ายสกิลเพิ่มขึ้น +1 แต้ม \n\nเพดาน \"ฟื้นตัวจากการชะงักต่อการเผชิญหน้า\" ของทวีพลัง (2) เพิ่มขึ้น +1 ครั้ง\n\nเอฟเฟกต์ต่อไปนี้ส่งผลเฉพาะและนับเฉพาะตัวตนที่มีหมวดคุณลักษณะ <บรรดาผู้ปกครอง> หรือ <บรรดาข้ารับใช้>:\nได้รับ [YesdragonEnhance] 1 หน่วย ตามทุก ๆ ผลรวมของ (การชะงักที่ต้านเนื่องจากทวีพลัง (2) + การชะงักที่โดน) 3 ครั้ง (ยกเว้นบังคับชะงัก; นับรวมตัวตนแนวหลัง)\n\nหากตัวตนนี้มีหมวดคุณลักษณะ <ตะวันออก> ก่อนตัวละครนี้ใช้สกิล E.G.O \"หยาดน้ำตาจากโลหิตอันมัวหมอง\" เพื่อโจมตี จะได้รับ [YesdragonEnhanceHead] 1 หน่วย",
       "summary": ""
+    },
+    {
+      "id": 2031111,
+      "name": "Compulsory Habitual Rumination for Late Night Overtime",
+      "desc": "Combat Start: 3 allied Identities with the earliest Deployment Order that share a Trait Keyword with this unit gain the following effects:\n- Gain 2 [Breath] Potency, +1 [Breath] Count, and Shield equal to 10% of their respective max HP\n- At 3+ highest Reson., gain 1 [OvertimePayDonQuixote] and 1 [IndigoResultUp]\n- When Staggered for the first time in this Encounter, gain Shield equal to 40% of its max HP (excluding forced Staggers)"
+    },
+    {
+      "id": 50011,
+      "name": "Holiday Gifts, Christmas Trees, and a Bawling Child",
+      "desc": "[SynergyActivationConditions]\nActivate the following effects based on the number of equipped Holiday E.G.O, Christmas Nightmare E.G.O, and TV Special: Christmas Shift E.G.O that meet the conditions stipulated in [SynergyActivationConditions_OvertimeReindeer] (includes Identities not on the field)\n\n[SynergyActivationEffect]\n(2)\nFor every equipped E.G.O that meets the [SynergyActivationConditions_OvertimeReindeer], their respective E.G.O Skills deal +(40 / # of Coins)% damage on the main target (max +(200 / # of Coins)% damage; rounded down)",
+      "summary": "(2) E.G.O Skills that meet the [SynergyActivationConditions_OvertimeReindeer] deal more damage"
+    },
+    {
+      "id": 50012,
+      "name": "Holiday Gifts, Christmas Trees, and a Bawling Child",
+      "desc": "(3)\nAt Attack End of an E.G.O Skill that meets the [SynergyActivationConditions_OvertimeReindeer], the allied Identity that used the said Skill gains 1 [ChristmasGiftBox] at the next Turn Start (once per turn per Identity)\n\nTurn Start: If an ally has [ChristmasGiftBox], inflict 1 [ChristmasCryingChild] on 1 targetable enemy that has the highest max HP (once per turn; in Focused Encounters, the part)",
+      "summary": "(3) At Attack End of an E.G.O Skill that meets the [SynergyActivationConditions_OvertimeReindeer], apply [ChristmasGiftBox] at the next Turn Start on the allied unit who used the said Skill. If an ally has [ChristmasGiftBox] at Turn Start, inflict [ChristmasCryingChild] on 1 enemy that has the highest max HP"
+    },
+    {
+      "id": 50013,
+      "name": "Holiday Gifts, Christmas Trees, and a Bawling Child",
+      "desc": "(5)\nSynergy (3) effects give 2 [ChristmasGiftBox] instead of 1\n\nAllied Identities that have [ChristmasGiftBox], using Skill 3 (including E.G.O Skills), deal +(60 / # of Coins)% damage against targets that have [ChristmasCryingChild] (rounded down)\n- If the said Identity is either a [PersonalityVibration], [PersonalitySinking], or [PersonalityBreath], deal +(120 / # of Coins)% damage instead (rounded down)\n\nHalve the amount of SP and E.G.O resources consumed when using an Awakening Skill of an E.G.O that meets the [SynergyActivationConditions_OvertimeReindeer] for the first time in an Encounter (rounded down)",
+      "summary": "(5) Deal more damage using Skill 3 (including E.G.O Skills) against targets that have [ChristmasCryingChild]; when using an E.G.O Awakening Skill for the first time in an Encounter, halve the amount of SP and E.G.O resources consumed"
     }
   ]
 }
