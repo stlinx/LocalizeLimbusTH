@@ -44,7 +44,10 @@ addon แปลไทยสำหรับ Limbus Company
 ## 📝 ประวัติการอัปเดตล่าสุด
 
 • ปรับแก้คำแปลตรงจุดต่างๆ  
+• แปลสกิล/พาซซีฟตัวตนใหม่  
+• แปลสกิล/พาซซีฟ E.G.O ใหม่  
 • แปลสกิล/พาซซีฟบอสใหม่  
+• แปลของขวัญ E.G.O ใหม่  
 • แปลสถานะใหม่  
 
 
@@ -87,7 +90,8 @@ addon แปลไทยสำหรับ Limbus Company
 ✔ พิเศษ : The 8th Walpurgis Night  [stlinx](https://www.facebook.com/jjet.smile)  
 ✘ 9.5 : Twining Threads  (WIP)  
 ✔ 9.5 : Mnestic Experrience  Onyx  
-✔ พิเศษ : The 10th Walpurgis Night  
+✔ พิเศษ : The 10th Walpurgis Night  JoshWaltz49  
+TBT 9.5 : Raindrops Keep Falling on My Head Onyx  
 
 **อื่นๆ**  
 • โน้ตของดันเต้ — 33%  [stlinx](https://www.facebook.com/jjet.smile)  
